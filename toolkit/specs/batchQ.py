@@ -44,8 +44,12 @@ def dial(cx, cy, r, needle_attrs, label_zero=True):
 #     the bore gage, and set the point where the indicator reads the maximum value as the reference point."
 #   Mitutoyo E12024 "Check Points for Measuring Instruments" p.6 Bore Gages: set the zero point before measurement; tilt the handle
 #     so that the guides enter first, followed by the anvil.
-#   Rocking tilt in the drawings is EXAGGERATED FOR VISIBILITY; the sign of the reading is as shown in the Mitutoyo example.
-NEEDLE_HOOK = 'class="rock" data-mode="peak" data-off="-70" data-amp="45" data-per="1.2" data-stop="2.4" data-cx="590" data-cy="330"'
+#   Rocking tilt in the drawings is EXAGGERATED FOR VISIBILITY.
+# REV 2 (30 Nov 2026, after ChatGPT CHANGES REQUIRED on rev e1d67672): Mitutoyo manual 99MAJ005A1 p.2 section 4 figure shows the
+#   smaller-bore pointer 7 divisions (0.07 mm) CLOCKWISE of the ring zero, with bore difference −0.07 (60.00 → 59.93). The hook
+#   sweep now peaks at +25.2° (7 × 3.6°) and the measurement dial points clockwise of zero; labels separate pointer direction
+#   ('7 DIV. CLOCKWISE OF 0') from the signed diameter difference ('Ø DIFF −0.07', part − ring).
+NEEDLE_HOOK = 'class="rock" data-mode="peak" data-off="-20" data-amp="45.2" data-per="1.2" data-stop="2.4" data-cx="590" data-cy="330"'
 
 H48 = dict(hook="Ø60 ring, Ø59.93?", hsize=88, hook2="Swing செய்து படியுங்கள்", h2size=50, s=0, e=4.2, svg=f'''
 <text class="fig" x="24" y="44">BORE GAUGE IN PART · SCHEMATIC</text><text class="fig" x="754" y="44" text-anchor="end" style="fill:{OR}">MITUTOYO EXAMPLE</text>
@@ -59,9 +63,10 @@ H48 = dict(hook="Ø60 ring, Ø59.93?", hsize=88, hook2="Swing செய்து
 <text x="220" y="95" text-anchor="middle" style="font:600 20px Plex" fill="#7FA6C4">ROCK</text>
 {dial(590, 330, 150, NEEDLE_HOOK)}
 <text x="590" y="530" text-anchor="middle" style="font:600 22px Plex" fill="#BFD6E8">ZERO SET IN Ø60.00 RING</text>
-<g class="a" data-t="2.5"><rect x="420" y="560" width="340" height="80" rx="14" fill="{PANEL}" stroke="{OR}" stroke-width="4"/>
-<text x="590" y="613" text-anchor="middle" style="font:800 40px Inter" fill="{OR}">READ −0.07</text></g>
-<text class="a" data-t="2.7" x="389" y="700" text-anchor="middle" style="font:700 28px Inter" fill="#fff">WIDEST CLOCKWISE SWING</text>
+<g class="a" data-t="2.5"><rect x="420" y="552" width="340" height="104" rx="14" fill="{PANEL}" stroke="{OR}" stroke-width="4"/>
+<text x="590" y="588" text-anchor="middle" style="font:600 20px Plex" fill="#BFD6E8">7 DIV. CLOCKWISE OF 0</text>
+<text x="590" y="634" text-anchor="middle" style="font:800 32px Inter" fill="{OR}">Ø DIFF −0.07</text></g>
+<text class="a" data-t="2.7" x="389" y="706" text-anchor="middle" style="font:700 28px Inter" fill="#fff">WIDEST CLOCKWISE SWING</text>
 <text x="24" y="742" style="font:400 18px Plex" fill="#7FA6C4">TILT EXAGGERATED FOR VISIBILITY</text>''')
 
 R48 = dict(id="48", slug="Bore_Gauge_Zero_and_Read", scenes=[
@@ -83,16 +88,17 @@ R48 = dict(id="48", slug="Bore_Gauge_Zero_and_Read", scenes=[
       body="Set ring-ல் swing செய்து, contact மிக ஆழமாக அழுந்தும் இடத்தை reference (0) ஆக்குங்கள்.", body_t=1.8),
  dict(s=11.2, e=17.0, tag="MEASURE  /  03", title="60.00 + (−0.07)", tsize=80, sub="= Ø59.93 mm", ssize=50,
       svg=fig("READ IN THE PART", "MITUTOYO MANUAL EXAMPLE", orange=True)
-          + dial(170, 260, 140, 'transform="rotate(-25.2 170 260)"') + f'''
-<text x="170" y="450" text-anchor="middle" style="font:600 22px Plex" fill="#BFD6E8">WIDEST CLOCKWISE</text>
+          + dial(170, 260, 140, 'transform="rotate(25.2 170 260)"') + f'''
+<text x="170" y="440" text-anchor="middle" style="font:600 20px Plex" fill="#BFD6E8">WIDEST CLOCKWISE:</text>
+<text x="170" y="468" text-anchor="middle" style="font:600 20px Plex" fill="#BFD6E8">7 DIV. PAST 0</text>
 <g class="a" data-t="0.3">{box(350, 80, 390, 84)}<text x="372" y="133" style="font:600 26px Plex" fill="#BFD6E8">RING</text>
 <text x="718" y="135" text-anchor="end" style="font:800 36px Inter" fill="#fff">60.00</text></g>
-<g class="a" data-t="0.7">{box(350, 184, 390, 84)}<text x="372" y="237" style="font:600 26px Plex" fill="#BFD6E8">READ</text>
+<g class="a" data-t="0.7">{box(350, 184, 390, 84)}<text x="372" y="237" style="font:600 26px Plex" fill="#BFD6E8">Ø DIFF</text>
 <text x="718" y="239" text-anchor="end" style="font:800 36px Inter" fill="{OR}">−0.07</text></g>
 <g class="a" data-t="1.1">{box(350, 288, 390, 96, GRN, 4)}<text x="372" y="347" style="font:600 26px Plex" fill="#BFD6E8">BORE</text>
 <text x="718" y="351" text-anchor="end" style="font:800 42px Inter" fill="{GRN}">Ø59.93</text></g>
-<text class="m a" data-t="1.4" x="545" y="430" text-anchor="middle" style="font-size:20px">BORE = RING + READING</text>
-<text class="m a" data-t="1.4" x="545" y="462" text-anchor="middle" style="font-size:20px">(WITH ITS SIGN) · mm</text>''',
+<text class="m a" data-t="1.4" x="545" y="430" text-anchor="middle" style="font-size:20px">BORE = RING + Ø DIFFERENCE</text>
+<text class="m a" data-t="1.4" x="545" y="462" text-anchor="middle" style="font-size:20px">(PART − RING) · mm</text>''',
       body="Part-லும் swing செய்து, needle மிக அதிகமாக clockwise போகும் இடத்தில் படியுங்கள்.", body_t=1.7),
  dict(s=17.0, e=22.8, tag="CHECK  /  04", title="Three checks", tsize=80, sub="Mitutoyo manual-படி.", ssize=50,
       svg=fig("BEFORE EVERY READING") + '<path d="M30 190H748M30 330H748" stroke="#2E5878" stroke-width="2"/>'
