@@ -71,13 +71,11 @@ Open item: the approved MP4s for 39–40 are not yet in `reels/` (scheduled from
 ## Drafts awaiting approval (proposed slots IST)
 | ID | Topic | Status | Length | Hook | CTA | Spec |
 |---|---|---|---|---|---|---|
-| – | (none yet; 48–49 in production for 2 Dec) | | | | | |
+| 48 | Bore gauge: zero in the setting ring at the deepest point; read at the widest clockwise swing; 60.00 + (−0.07) = Ø59.93 (Mitutoyo bore gage manual) | draft rev 1 – proposed 30 Nov 2026 09:00 IST · private vidIQ draft | 28.2 s | cold-open demo | SAVE | batchQ.py |
+| 49 | Spot drill angle > drill point angle (ISCAR: > proper, = acceptable, < improper; 118° drill → 120° spot as example) | draft rev 1 – proposed 30 Nov 2026 19:30 IST · private vidIQ draft | 28.2 s | countdown quiz | SAVE | batchQ.py |
 
 ## Queue – from 26 Nov 2026 (two a day, 09:00 and 19:30 IST)
-Take topics in this order; IDs are assigned when produced (next is 48). Slot dates below are targets and now run about a day later than written (45 rev 3 and 47 rev 2 re-slotted to 25 Nov after the 23 Nov audit; 24 Nov slots unused). Each line: target slot · topic and angle · hook · CTA · source to verify against. The producer verifies every teaching point at production (Hard rule 4); if a point can't be verified, simplify it or take the next topic and say why. Order avoids two of the same hook or subject back to back.
-- 24 Nov 09:00 · Bore gauge: zero on the setting ring and read at the turning point while rocking (smallest diameter) · cold-open demo · SAVE · Mitutoyo bore gauge instructions (Mitutoyo calls it the highest displayed value – word it carefully)
-- 24 Nov 19:30 · G28 Z0 vs G91 G28 Z0: the intermediate point (label by control) · wrong vs right · SEND · Haas G28 code reference
-- 25 Nov 09:00 · Spot drill angle equal to or slightly larger than the drill point angle (e.g. 118° drill → 120° spot) · countdown quiz · SAVE · ISCAR drilling handbook / drill maker
+Take topics in this order; IDs are assigned when produced (next is 50). Slot dates below are targets and now run about a day later than written (45 rev 3 and 47 rev 2 re-slotted to 25 Nov after the 23 Nov audit; 24 Nov slots unused). Each line: target slot · topic and angle · hook · CTA · source to verify against. The producer verifies every teaching point at production (Hard rule 4); if a point can't be verified, simplify it or take the next topic and say why. Order avoids two of the same hook or subject back to back.
 - 25 Nov 19:30 · ER collet: insert the shank at least 2/3 of the collet length · cold-open demo · SEND · REGO-FIX ER collet guidance
 - 26 Nov 09:00 · Edge symbol (ISO 13715): + allows burr/passing, − requires undercut, with a size · wrong vs right · SAVE · ISO 13715
 - 26 Nov 19:30 · Vise setup: seat the part on parallels and check they no longer move · cold-open demo · SEND · vise maker's instructions (e.g. Kurt) / Haas
@@ -86,4 +84,4 @@ Take topics in this order; IDs are assigned when produced (next is 48). Slot dat
 - 28 Nov 09:00 · 25–50 mm micrometer: zero check reads 25.000 on the setting standard, not 0.000 · wrong vs right · SAVE · Mitutoyo micrometer instructions
 - 28 Nov 19:30 · Recap quiz: tap drill size (D − P), dial indicator reading, vernier reading · countdown quiz · SAVE · sources of Reels 31, 20 and 19
 
-Later: setting Z with a gauge block – subtract the block height (Haas mill example) · wrong vs right · SAVE · Haas mill operator's manual + Setting 64 (deferred 22 Nov: Haas manual pages could not be read from the producer session, so the Haas-specific offset steps were not verified; produce when they can be). Probing a work offset in detail (cycle updates or only reports, by system – Renishaw / Haas probing docs); builder-specific M-codes (beyond common M-codes, check the manual).
+Later: G28 Z0 vs G91 G28 Z0 (deferred 30 Nov: Haas pages return 403 from the producer session, so the Haas text could not be read and verified here; produce when they can be). Setting Z with a gauge block – subtract the block height (Haas mill example) · wrong vs right · SAVE · Haas mill operator's manual + Setting 64 (deferred 22 Nov: Haas manual pages could not be read from the producer session, so the Haas-specific offset steps were not verified; produce when they can be). Probing a work offset in detail (cycle updates or only reports, by system – Renishaw / Haas probing docs); builder-specific M-codes (beyond common M-codes, check the manual).

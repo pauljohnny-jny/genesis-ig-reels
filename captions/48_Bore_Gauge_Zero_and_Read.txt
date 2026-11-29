@@ -1,0 +1,7 @@
+Ø60 ring, Ø59.93? Bore gauge-ஐ setting ring-ல் zero செய்து, part-ல் படிப்பது எப்படி.
+
+Mitutoyo bore gage manual-படி: set ring-ல் gauge-ஐ guide பக்கம் முதலில் நுழைத்து, முன்னும் பின்னும் ஆட்டுங்கள் (oscillate); contact point மிக ஆழமாக அழுந்தும் இடமே reference point – அங்கே dial bezel-ஐ 0-க்குத் திருப்புங்கள். Part-லும் அதே போல் ஆட்டி, needle மிக அதிகமாக clockwise போகும் இடத்தில் படியுங்கள். Bore Ø = ring Ø + read value (sign உடன்). Mitutoyo உதாரணம்: 60.00 + (−0.07) = 59.93 mm. கூடுதல் விவரம்: ring, part இரண்டிலும் dirt இருந்தால் அளவு பிழையாகும்; தொடர்ந்து அளக்கும்போதும் ring-ல் அடிக்கடி மீண்டும் zero சரிபாருங்கள். Assumptions: metric (mm), dial-type bore gauge, 0.01 mm graduation; reading-ன் sign உங்கள் indicator-ல் காட்டியபடி; reel drawing schematic, tilt பெரிதாகக் காட்டப்பட்டுள்ளது. VMC operator-கள் tilt-ல் அல்ல, turning point-ல் மட்டும் படியுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #BoreGauge #PrecisionMeasurement
