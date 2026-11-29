@@ -70,6 +70,10 @@ window.render=function(t){
   s.querySelectorAll('.blink').forEach(e=>{const a=+e.dataset.t; e.style.opacity=tl<a?0:(+(e.dataset.o||0.35))*cl(1-(tl-a)/0.35);});
   s.querySelectorAll('.shake').forEach(e=>{const a=+e.dataset.t; const k=tl-a; const x=(k>=0&&k<0.4)?Math.sin(k*90)*8*(0.4-k)/0.4:0;
     e.setAttribute('transform',`translate(${x} 0)`);});
+  s.querySelectorAll('.rock').forEach(e=>{const per=+(e.dataset.per||1.2),amp=+(e.dataset.amp||5),off=+(e.dataset.off||0),stp=e.dataset.stop;
+    const tt=(stp!==undefined&&tl>+stp)?+stp:tl; const ph=2*Math.PI*tt/per;
+    const ang=e.dataset.mode=='peak'?off+amp*Math.pow(Math.cos(ph),2):off+amp*Math.sin(ph);
+    e.setAttribute('transform',`rotate(${ang} ${e.dataset.cx} ${e.dataset.cy})`);});
   s.querySelectorAll('.spin').forEach(e=>{const r=+(e.dataset.r||1); e.setAttribute('transform',`rotate(${(r*tl*120)%360} ${e.dataset.cx} ${e.dataset.cy})`);});
  });
 };

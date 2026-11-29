@@ -1,0 +1,7 @@
+118° drill: spot = ? Spot drill angle-ஐ drill point angle-உடன் பொருத்துவது எப்படி.
+
+ISCAR Drilling Handbook-படி: spot hole angle > drill point angle = proper; சமம் = acceptable, ஆனால் optimal அல்ல; சிறியது = improper. எனவே spot drill-ன் point angle, drill-ஐ விட சற்று பெரியதாக இருக்க வேண்டும் – உதாரணம்: 118° drill → 120° spot. கூடுதல் விவரம்: spot angle சிறியதாக இருந்தால் (எ.கா. 118° drill-க்கு 90° spot), drill-ன் வெளி cutting edge chisel edge-க்கு முன்பே workpiece-ஐத் தொடும்; shock load-ஆல் drill சேதமடையலாம் (ISCAR). Assumptions: 120° என்பது "சற்று பெரியது" என்பதற்கான உதாரணம் மட்டும்; உங்கள் drill-ன் point angle-ஐ tool data-வில் பாருங்கள்; reel drawing schematic, angles பெரிதாகக் காட்டப்பட்டுள்ளன. VMC operator-கள் spot tool-ன் angle-ஐ setup sheet-உடன் ஒப்பிடுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #Drilling #CNCMachining
