@@ -65,6 +65,7 @@ Recovery source base: `https://raw.githubusercontent.com/pauljohnny-jny/genesis-
 | 46 | Blind-hole tapping: drill ≥ thread + chamfer + 1 pitch (Kennametal Tech Tip #65; M8 × 1.25 → 17 mm) | live – 23 Nov 2026 19:31:33 IST · [permalink](https://www.instagram.com/reel/DgFi-exmfsb/) (approved caption matched) · MP4 in reels/ | 28.2 s | cold-open demo | SEND | batchO.py |
 | 45 | Thread plug gauge GO / NOT GO: GO full length, NOT GO ≤ 2 turns at each accessible end, short-thread rule, minor Ø checked separately (ISO 1502:1996) | approved 30 Nov (ChatGPT exact-version approval under Johnny's delegation, Hard rule 1) – vidIQ scheduled 1 Dec 2026 09:00 IST (pending, not live) · MP4 in reels/ | 28.2 s | interview question | SAVE | batchO.py |
 | 47 | ISO material groups P M K N S H and colour codes (ISO 513:2012; K = cast iron, red; K10 vs K30 within the K01–K40 range) | approved 30 Nov (ChatGPT exact-version approval under Johnny's delegation, Hard rule 1) – vidIQ scheduled 1 Dec 2026 19:30 IST (pending, not live) · MP4 in reels/ | 28.2 s | countdown quiz | SAVE | batchP.py |
+| 48 | Bore gauge: zero in the setting ring at the deepest point; read at the widest clockwise swing; 60.00 + (−0.07) = Ø59.93 (Mitutoyo bore gage manual) | approved 30 Nov rev 2 (ChatGPT exact-version approval under Johnny's delegation, Hard rule 1) – vidIQ scheduled 30 Nov 2026 09:00 IST (pending, not live) · MP4 in reels/ | 28.2 s | cold-open demo | SAVE | batchQ.py |
 | 49 | Spot drill angle > drill point angle (ISCAR: > proper, = acceptable, < improper; 118° drill → 120° spot as example) | approved 30 Nov (ChatGPT exact-version approval under Johnny's delegation, Hard rule 1) – vidIQ scheduled 30 Nov 2026 19:30 IST (pending, not live) · MP4 in reels/ | 28.2 s | countdown quiz | SAVE | batchQ.py |
 
 Open item: the approved MP4s for 39–40 are not yet in `reels/` (scheduled from the vidIQ-hosted copies). Add them unchanged when the bytes are available.
@@ -72,7 +73,6 @@ Open item: the approved MP4s for 39–40 are not yet in `reels/` (scheduled from
 ## Drafts awaiting approval (proposed slots IST)
 | ID | Topic | Status | Length | Hook | CTA | Spec |
 |---|---|---|---|---|---|---|
-| 48 | Bore gauge: zero in the setting ring at the deepest point; read at the widest clockwise swing; 60.00 + (−0.07) = Ø59.93 (Mitutoyo bore gage manual) | draft rev 2 (30 Nov review: pointer 7 div. clockwise of zero for the smaller bore; caption separates Ø difference from pointer direction) – proposed 30 Nov 2026 09:00 IST · private vidIQ draft | 28.2 s | cold-open demo | SAVE | batchQ.py |
 
 ## Queue – from 26 Nov 2026 (two a day, 09:00 and 19:30 IST)
 Take topics in this order; IDs are assigned when produced (next is 50). Slot dates below are targets and now run about a day later than written (45 rev 3 and 47 rev 2 re-slotted to 25 Nov after the 23 Nov audit; 24 Nov slots unused). Each line: target slot · topic and angle · hook · CTA · source to verify against. The producer verifies every teaching point at production (Hard rule 4); if a point can't be verified, simplify it or take the next topic and say why. Order avoids two of the same hook or subject back to back.
