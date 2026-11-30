@@ -73,11 +73,11 @@ Open item: the approved MP4s for 39–40 are not yet in `reels/` (scheduled from
 ## Drafts awaiting approval (proposed slots IST)
 | ID | Topic | Status | Length | Hook | CTA | Spec |
 |---|---|---|---|---|---|---|
+| 50 | ER collet: insert the shank to full length if possible, never less than 2/3 of the collet bore length (REGO-FIX ER catalogue; 30 mm × 2/3 = 20 mm example) | draft – proposed 2 Dec 2026 09:00 IST (private vidIQ draft, not scheduled) | 28.2 s | cold-open demo | SEND | batchR.py |
+| 51 | ISO 13715 edge symbol: + passing permitted, − undercut required, ± only with a size; −0.3 = undercut 0…0.3, no burr (ISO 13715:2017 §4.2–4.3) | draft – proposed 2 Dec 2026 19:30 IST (private vidIQ draft, not scheduled) | 28.2 s | wrong vs right | SAVE | batchR.py |
 
 ## Queue – from 26 Nov 2026 (two a day, 09:00 and 19:30 IST)
-Take topics in this order; IDs are assigned when produced (next is 50). Slot dates below are targets and now run about a day later than written (45 rev 3 and 47 rev 2 re-slotted to 25 Nov after the 23 Nov audit; 24 Nov slots unused). Each line: target slot · topic and angle · hook · CTA · source to verify against. The producer verifies every teaching point at production (Hard rule 4); if a point can't be verified, simplify it or take the next topic and say why. Order avoids two of the same hook or subject back to back.
-- 25 Nov 19:30 · ER collet: insert the shank at least 2/3 of the collet length · cold-open demo · SEND · REGO-FIX ER collet guidance
-- 26 Nov 09:00 · Edge symbol (ISO 13715): + allows burr/passing, − requires undercut, with a size · wrong vs right · SAVE · ISO 13715
+Take topics in this order; IDs are assigned when produced (next is 52). Slot dates below are targets and now run about a day later than written (45 rev 3 and 47 rev 2 re-slotted to 25 Nov after the 23 Nov audit; 24 Nov slots unused). Each line: target slot · topic and angle · hook · CTA · source to verify against. The producer verifies every teaching point at production (Hard rule 4); if a point can't be verified, simplify it or take the next topic and say why. Order avoids two of the same hook or subject back to back.
 - 26 Nov 19:30 · Vise setup: seat the part on parallels and check they no longer move · cold-open demo · SEND · vise maker's instructions (e.g. Kurt) / Haas
 - 27 Nov 09:00 · Reading a position tolerance frame: ⌖ Ø0.1 | A | B | C · countdown quiz · SAVE · ISO 1101
 - 27 Nov 19:30 · Thread milling vs tapping: when each fits · interview question · SAVE · Sandvik Coromant threading guidance

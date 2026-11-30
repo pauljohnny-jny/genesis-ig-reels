@@ -1,0 +1,7 @@
+−0.3 = burr OK? ISO 13715 edge symbol + / − / ± படிப்பது எப்படி.
+
+ISO 13715:2017-படி: + = கூடுதல் material அனுமதி (passing), undercut அனுமதி இல்லை; − = material நீக்கம் தேவை (undercut), passing அனுமதி இல்லை; ± = இரண்டும் அனுமதி, ஆனால் size-உடன் மட்டுமே பயன்படுத்தலாம். External edge-ல் burr என்பது passing-ன் ஒரு வகை. கூடுதல் விவரம் (§4.3): ஒரே value கொடுத்தால் மறு limit 0 – −0.3 என்றால் undercut 0 முதல் 0.3 mm வரை, burr / passing கூடாது; +0.3 என்றால் passing 0 முதல் 0.3 mm வரை, undercut கூடாது. இதே sign விதி internal edge-க்கும் பொருந்தும். Assumptions: mm அலகு, ISO 13715:2017 drawing; reel-ல் symbol schematic-ஆகவும் edge size பெரிதாகவும் காட்டப்பட்டுள்ளது. VMC operator-கள் deburr செய்யும் முன் drawing-ல் sign, size, எந்த edge என்று படியுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #EngineeringDrawing #CNCMachining
