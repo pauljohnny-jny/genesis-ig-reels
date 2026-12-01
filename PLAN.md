@@ -75,11 +75,11 @@ Open item: the approved MP4s for 39–40 are not yet in `reels/` (scheduled from
 ## Drafts awaiting approval (proposed slots IST)
 | ID | Topic | Status | Length | Hook | CTA | Spec |
 |---|---|---|---|---|---|---|
+| 52 | Vise setup: tighten, tap the part down with a soft hammer until both parallels cannot be moved by hand; same-size pair, only as high as needed (US Army OD1644; Kurt vise manual) | draft – proposed 3 Dec 2026 09:00 IST (private vidIQ draft, not scheduled) | 28.2 s | cold-open demo | SEND | batchS.py |
+| 53 | Position frame ⌖ Ø0.1 \| A \| B \| C: Ø = cylindrical zone, axis within 0.05 of true position; 2 × √(ΔX² + ΔY²) ≤ 0.1; datum order left → right (ISO 1101, Zeiss ISO 1101 poster) | draft – proposed 3 Dec 2026 19:30 IST (private vidIQ draft, not scheduled) | 28.2 s | countdown quiz | SAVE | batchS.py |
 
 ## Queue – from 26 Nov 2026 (two a day, 09:00 and 19:30 IST)
-Take topics in this order; IDs are assigned when produced (next is 52). Slot dates below are targets and now run about a day later than written (45 rev 3 and 47 rev 2 re-slotted to 25 Nov after the 23 Nov audit; 24 Nov slots unused). Each line: target slot · topic and angle · hook · CTA · source to verify against. The producer verifies every teaching point at production (Hard rule 4); if a point can't be verified, simplify it or take the next topic and say why. Order avoids two of the same hook or subject back to back.
-- 26 Nov 19:30 · Vise setup: seat the part on parallels and check they no longer move · cold-open demo · SEND · vise maker's instructions (e.g. Kurt) / Haas
-- 27 Nov 09:00 · Reading a position tolerance frame: ⌖ Ø0.1 | A | B | C · countdown quiz · SAVE · ISO 1101
+Take topics in this order; IDs are assigned when produced (next is 54). Slot dates below are targets and now run about a day later than written (45 rev 3 and 47 rev 2 re-slotted to 25 Nov after the 23 Nov audit; 24 Nov slots unused). Each line: target slot · topic and angle · hook · CTA · source to verify against. The producer verifies every teaching point at production (Hard rule 4); if a point can't be verified, simplify it or take the next topic and say why. Order avoids two of the same hook or subject back to back.
 - 27 Nov 19:30 · Thread milling vs tapping: when each fits · interview question · SAVE · Sandvik Coromant threading guidance
 - 28 Nov 09:00 · 25–50 mm micrometer: zero check reads 25.000 on the setting standard, not 0.000 · wrong vs right · SAVE · Mitutoyo micrometer instructions
 - 28 Nov 19:30 · Recap quiz: tap drill size (D − P), dial indicator reading, vernier reading · countdown quiz · SAVE · sources of Reels 31, 20 and 19

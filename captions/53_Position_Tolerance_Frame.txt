@@ -1,0 +1,7 @@
+Ø0.1 = ±0.1? Position tolerance frame ⌖ Ø0.1 | A | B | C படிப்பது எப்படி.
+
+ISO 1101 (Zeiss ISO 1101 poster)-படி: tolerance value-க்கு முன் Ø இருந்தால் tolerance zone ஒரு cylinder. Hole-ன் axis, datums A, B, C-ல் இருந்து box-ல் உள்ள theoretically exact dimensions (TED) காட்டும் true position-ஐ மையமாகக் கொண்ட Ø0.1 mm cylinder-க்குள் இருக்க வேண்டும். அதனால் true position-ல் இருந்து அதிகபட்சம் 0.1 ÷ 2 = 0.05 mm, எந்தத் திசையிலும். Check: 2 × √(ΔX² + ΔY²) ≤ 0.1. உதாரணம்: ΔX 0.03, ΔY 0.03 → 2 × √(0.03² + 0.03²) ≈ 0.085 – சரி; ΔX 0.04, ΔY 0.04 → 2 × √(0.04² + 0.04²) ≈ 0.113 – ΔX, ΔY தனித்தனியாக 0.05-க்குள் இருந்தாலும் zone-க்கு வெளியே. கூடுதல் விவரம்: datum letters தனித்தனி box-களில் இருந்தால் இடமிருந்து வலம் உள்ள வரிசையே முன்னுரிமை (A primary, B secondary, C tertiary); அளக்கும்போதும் அதே வரிசையைப் பின்பற்ற வேண்டும் (ISO 5459). Ø இல்லை என்றால் tolerance leader arrow திசையில் மட்டும். Assumptions: mm, hole axis datum A-க்குச் செங்குத்து, MMC modifier இல்லை; check ஒரு cross-section-க்கு மட்டும் simplified – requirement axis முழு நீளத்துக்கும் பொருந்தும்; ΔX, ΔY மதிப்புகள் உதாரணம்; reel drawing schematic, zone பெரிதாகக் காட்டப்பட்டுள்ளது. VMC operator-கள் X, Y deviation-ஐத் தனித்தனியாக அல்ல, சேர்த்துப் பாருங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #GDT #EngineeringDrawing
