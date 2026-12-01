@@ -1,0 +1,7 @@
+Shank 1/3 உள்ளே? ER collet-ல் tool shank-ஐ எவ்வளவு ஆழம் நுழைக்க வேண்டும்.
+
+REGO-FIX ER catalogue-படி: முடிந்தால் shank-ஐ collet முழு நீளம் நுழைப்பது சிறந்தது; ஒருபோதும் collet bore length-ன் 2/3-க்குக் குறைவாக நுழைக்க வேண்டாம். குறைவாக நுழைத்தால் collet நிரந்தரமாக deform ஆகலாம், runout மோசமாகும். உதாரணம்: 30 mm × 2/3 = 20 mm குறைந்தபட்ச நுழைவு. கூடுதல் விவரம்: oversize shank-ஐ clamp செய்யாதீர்கள் – Ø12.2 mm shank-க்கு Ø12–11 mm collet வேண்டாம்; அடுத்த பெரிய collet (Ø12.5–11.5 அல்லது Ø13–12 mm) பயன்படுத்துங்கள் (REGO-FIX). Assembly: முதலில் collet-ஐ nut-ல் click ஆகும் வரை அழுத்தி, பிறகு nut-ஐ holder-ல் screw செய்யுங்கள்; nut-ஐ torque wrench-ஆல் இறுக்க REGO-FIX பரிந்துரைக்கிறது. Assumptions: REGO-FIX ER collet; 30 mm ஒரு உதாரண bore length மட்டும் – உங்கள் collet size-ன் bore length-ஐ catalogue-ல் பாருங்கள்; reel drawing schematic, அளவுக்கு வரையப்படவில்லை. VMC operator-கள் tool set செய்யும் முன் shank நுழைவு ஆழத்தைச் சரிபாருங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCTooling #CNCMachining
