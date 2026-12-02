@@ -1,0 +1,7 @@
+Parallel நகர்கிறதா? Vise-ல் part-ஐ parallels மேல் சரியாக seat செய்வது எப்படி.
+
+US Army milling course OD1644-படி: vise jaws-ஐ இறுக்கிய பின், soft hammer-ஆல் part-ன் மேல் பரப்பில் தட்டுங்கள்; parallels-ஐக் கையால் நகர்த்த முடியாத வரை தொடருங்கள். ஒரு parallel இன்னும் நகர்ந்தால் part அதன் மேல் அமரவில்லை. Seat ஆன பின் மேலும் இறுக்கினால் part parallels-ல் இருந்து மேலே எழலாம். Kurt vise manual-படி: பெரும்பாலான job-களுக்கு workpiece-க்கும் parallels-க்கும் இடையே tight contact தேவை; part-ஐ jaws-ன் நடுவில் வையுங்கள். கூடுதல் விவரம்: இரண்டு parallels-ம் ஒரே அளவு; cut-க்குத் தேவையான உயரம் மட்டும் – part-ன் அடிப்பகுதி jaw top-க்குச் சமமாக அல்லது கீழே இருக்க வேண்டும் (Kurt); அதிக உயரம் jaw-ன் பிடிப்பைக் குறைக்கும் (OD1644). Vise handle-ஐ hammer-ஆல் அடிக்க வேண்டாம் (Kurt). Assumptions: machine vise, ஒரே அளவு parallel pair; reel drawing schematic, gap பெரிதாகக் காட்டப்பட்டுள்ளது; உங்கள் vise maker-ன் manual-ஐப் பாருங்கள். VMC operator-கள் cycle start-க்கு முன் இரண்டு parallels-ஐயும் கையால் சோதியுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCSetup #CNCMachining
