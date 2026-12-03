@@ -1,0 +1,7 @@
+Tap or thread mill? Thread milling vs tapping – எப்போது எதைத் தேர்வு செய்வது.
+
+Sandvik Coromant Threading Application guide (C-2920-031)-படி thread milling first choice ஆக இருக்க வேண்டிய நிலைகள்: chip breaking / chip evacuation பிரச்சினை தரும் material; அதிக cutting force தரும் tough material; shoulder அல்லது blind hole அடிக்கு அருகில் thread; thin-walled part; unstable setup; tool inventory குறைக்க வேண்டும்; விலை உயர்ந்த part-ல் tap உடையும் risk வேண்டாம் (thread mill-ஐ part-ல் இருந்து முழுவதும் எடுக்கலாம்). மற்ற இடங்களில் tapping-ம் பொதுவான threading முறை; component மற்றும் machine-ஐப் பொறுத்துத் தேர்வு. Tap-க்கு ஒவ்வொரு thread size-க்கும் தனி tool; ஒரே pitch உள்ள பல Ø-களுக்கு ஒரு thread mill போதும் (உதாரணம்: M12 × 1.5, M16 × 1.5). கூடுதல் விவரம்: thread milling-க்கு machine X, Y, Z மூன்றும் ஒரே நேரத்தில் நகர வேண்டும் (helical path); radius correction மூலம் thread tolerance-ஐ offset-ல் சரிசெய்யலாம்; blind hole-ல் கூடுதல் drill depth இல்லாமல் அடி வரை full thread (Sandvik). Assumptions: metric threads, CNC machining centre; M12 × 1.5 / M16 × 1.5 உதாரணம் மட்டும் – thread mill-ன் catalogue range-ஐப் பாருங்கள்; reel drawing schematic. VMC operator-கள் setup sheet-ல் உள்ள threading tool-ஐ drawing thread-உடன் ஒப்பிடுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #ThreadMilling #CNCMachining

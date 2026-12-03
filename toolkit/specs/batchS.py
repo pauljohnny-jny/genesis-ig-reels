@@ -30,6 +30,9 @@ def chip(x, y, w, lab, t, col="#fff", stroke=LINE):
 #     "Most jobs require a tight contact between the workpiece and the parallels." "place the part in the center of the jaws";
 #     "When using parallels ... select a size that keeps the bottom of the clamped part at or below the top of the movable and
 #     stationary jaws." "handle extensions, air impact wrenches, breaker bars or hammer strikes are not recommended" (on the handle).
+#   Rev 2 (2 Dec 2026, reviewer CHANGE-52): Kurt D688 manual (kurtworkholding.com online_D688.pdf) p.4 secure vise mounting and
+#     p.5 suitable clamping torque are separate pre-start checks, so seating is shown as one check, not 'ready to cut';
+#     hand test labelled machine stopped, before cycle start.
 #   Drawing is schematic; the gap under the part is EXAGGERATED FOR VISIBILITY.
 def vise(dx=0):
     """End section of a machine vise (schematic): bed, fixed jaw left, movable jaw right (offset dx)."""
@@ -67,19 +70,20 @@ R52 = dict(id="52", slug="Vise_Parallels_Seat_the_Part", scenes=[
 <g class="a" data-t="1.6">{box(282, 410, 214, 84, OR, 3)}<text x="389" y="447" text-anchor="middle" style="font:700 24px Inter" fill="{OR}">2 TAP TOP</text>
 <text x="389" y="480" text-anchor="middle" style="font:600 20px Plex" fill="#BFD6E8">OF THE PART</text></g>
 <g class="a" data-t="1.8">{box(524, 410, 214, 84, GRN, 3)}<text x="631" y="447" text-anchor="middle" style="font:700 24px Inter" fill="{GRN}">3 TRY BY HAND</text>
-<text x="631" y="480" text-anchor="middle" style="font:600 20px Plex" fill="#BFD6E8">PARALLELS LOCKED</text></g>''',
+<text x="631" y="480" text-anchor="middle" style="font:600 20px Plex" fill="#BFD6E8">MACHINE STOPPED</text></g>''',
       body="Jaws-ஐ இறுக்கிய பின், soft hammer-ஆல் part மேல் தட்டுங்கள் – parallels கையால் நகராத வரை.", body_t=2.0),
  dict(s=11.2, e=17.0, tag="CHECK  /  03", title="Try both parallels", tsize=76, sub="ஒன்று நகர்ந்தாலும் தவறு.", ssize=50,
-      svg=fig("BY HAND · BEFORE CYCLE START", "OD1644", orange=True) + f'''
+      svg=fig("MACHINE STOPPED · BEFORE CYCLE START", "OD1644", orange=True) + f'''
 <g class="a" data-t="0.2">{box(40, 70, 338, 200, RED, 3)}<text x="209" y="118" text-anchor="middle" style="font:800 28px Inter" fill="{RED}">ONE MOVES</text>
 <text x="209" y="166" text-anchor="middle" style="font:600 22px Plex" fill="#BFD6E8">PART NOT SEATED</text>
 <text x="209" y="206" text-anchor="middle" style="font:600 22px Plex" fill="#BFD6E8">→ TAP AGAIN</text></g>{cross(330, 240, 0.4)}
 <g class="a" data-t="0.7">{box(400, 70, 338, 200, GRN, 3)}<text x="569" y="118" text-anchor="middle" style="font:800 28px Inter" fill="{GRN}">BOTH LOCKED</text>
 <text x="569" y="166" text-anchor="middle" style="font:600 22px Plex" fill="#BFD6E8">PART SEATED</text>
-<text x="569" y="206" text-anchor="middle" style="font:600 22px Plex" fill="#BFD6E8">→ READY TO CUT</text></g>{tick(690, 240, 0.9)}
+<text x="569" y="206" text-anchor="middle" style="font:600 22px Plex" fill="#BFD6E8">→ SEATING CHECK PASSED</text></g>{tick(690, 240, 0.9)}
 <g class="a" data-t="1.2">{box(40, 300, 698, 120, OR, 3)}<text x="389" y="350" text-anchor="middle" style="font:800 28px Inter" fill="{OR}">AFTER IT IS SET:</text>
 <text x="389" y="394" text-anchor="middle" style="font:600 24px Plex" fill="#fff">MORE TIGHTENING CAN LIFT THE PART</text></g>
-<text class="m a" data-t="1.4" x="389" y="470" text-anchor="middle" style="font-size:20px">US ARMY OD1644 · MILLING MACHINE OPERATIONS</text>''',
+<text class="a" data-t="1.4" x="389" y="455" text-anchor="middle" style="font:700 21px Plex" fill="{OR}">SEATING = ONE CHECK · CLAMP FORCE + SETUP CHECKS TOO</text>
+<text class="m a" data-t="1.4" x="389" y="495" text-anchor="middle" style="font-size:20px">US ARMY OD1644 · KURT D688 MANUAL p.4–5</text>''',
       body="Seat ஆன பின் மேலும் இறுக்கினால் part parallels-ல் இருந்து மேலே எழலாம்.", body_t=1.6),
  dict(s=17.0, e=22.8, tag="SETUP  /  04", title="Three setup rules", tsize=76, sub="Kurt + OD1644", ssize=50,
       svg=fig("BEFORE YOU CLAMP") + '<path d="M30 190H748M30 330H748" stroke="#2E5878" stroke-width="2"/>'

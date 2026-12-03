@@ -1,0 +1,7 @@
+25–50 mic: 0.00? 25–50 mm outside micrometer-ன் reference-ஐ setting standard-ல் check செய்வது எப்படி.
+
+25–50 mm micrometer-ல் anvil-ம் spindle-ம் ஒன்றையொன்று தொடாது; measuring faces-ஐ மூடி zero check செய்வது 0–25 mm micrometer-க்கு மட்டும் (Mitutoyo E12024). 25 mm setting standard-ஐ anvil, spindle இடையே வைத்து, ratchet stop மூலம் constant force கொடுத்து, reading 25.00 mm காட்ட வேண்டும் – 0.00 அல்ல. 25.01 என்று காட்டினால் reference சரியில்லை: maker manual-படி adjust செய்த பிறகே part அளவுங்கள். உதாரண reading: sleeve 32 mm + thimble 0.37 mm = 32.37 mm. Mitutoyo user's manual-படி: room temperature-ல் instrument நிலைபெறட்டும்; measuring faces மற்றும் standard-ல் உள்ள oil, dust-ஐத் துடையுங்கள்; அளக்கும் அதே posture-ல் reference check; periodically calibrated setting standard பயன்படுத்துங்கள். கூடுதல் விவரம்: நீண்ட நேரம் அளந்தால் thermal expansion-க்காக reference-ஐ மீண்டும் சரிபாருங்கள். Assumptions: metric analog micrometer, 0.01 mm thimble division; 25.01 மற்றும் 32.37 உதாரண மதிப்புகள்; reel drawing schematic. VMC operator-கள் 25–50 mic-ஐப் பயன்படுத்தும் முன் 25 mm standard-ல் 25.00 என உறுதிசெய்யுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #Micrometer #PrecisionMeasurement
