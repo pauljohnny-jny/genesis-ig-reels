@@ -1,0 +1,7 @@
+82° countersink for M8? ISO metric countersunk screw-க்கு countersink angle எவ்வளவு.
+
+ISO 10642 (hexagon socket countersunk head screws, M2–M20)-படி head angle 90° முதல் 92° வரை; எனவே M8 ISO 10642 screw-க்கு 90° countersink. Inch flat head socket screws (ASME B18.3)-ன் head 82° (Unbrako catalogue). 82° seat-ல் 90° head வைத்தால் head-ன் rim மட்டுமே தொடும்; angle பொருந்தினால் head முழு cone-லும் அமரும். கூடுதல் விவரம்: எல்லா countersunk screw-ம் 90° அல்ல – Unbrako metric flat head catalogue-ல் M20-க்கு மேல் head angle 60°–62°. Assumptions: ISO 10642 metric screw; tool angle = countersink-ன் included angle; reel drawing section schematic, angle வேறுபாடு பெரிதாகக் காட்டப்பட்டுள்ளது (exaggerated for visibility). VMC operator-கள் drawing அல்லது BOM-ல் screw standard-ஐப் பார்த்த பிறகே countersink tool-ஐ load செய்யுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCMachining #Fasteners
