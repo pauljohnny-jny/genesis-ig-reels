@@ -1,0 +1,7 @@
+41.125 mm: 6 blocks? Gauge block stack – குறைந்த blocks-ஆல் size-ஐ உருவாக்குவது எப்படி.
+
+Mitutoyo gauge block guide-படி: முடிந்தவரை குறைந்த எண்ணிக்கை blocks; முடிந்தவரை தடிமனான blocks; தேவையான size-ன் கடைசி (least significant) digit-ல் இருந்து தொடங்கி முன்னோக்கி வாருங்கள். உதாரணம் (Mitutoyo 103-block set): 41.125 − 1.005 = 40.12; 40.12 − 1.12 = 39; 39 − 14 = 25; 25 − 25 = 0 → 1.005 + 1.12 + 14 + 25 = 41.125 mm (4 blocks). 1.005 + 1.12 + 1.5 + 2.5 + 10 + 25-ம் அதே size, ஆனால் 6 blocks. Wring-க்கு முன்: faces-ஐ cleaning agent-ஆல் துடையுங்கள்; optical flat-ஆல் burr சோதியுங்கள்; மிகக் குறைந்த oil தடவி, film கிட்டத்தட்ட போகும் வரை துடையுங்கள். கூடுதல் விவரம்: தடிமனான blocks-ஐ 90°-ல் குறுக்காக வைத்து, லேசான அழுத்தத்துடன் சுழற்றி wring செய்யுங்கள்; thin block-ஐ முதலில் ஒரு thick block மேல் wring செய்யுங்கள் (வளையாமல் இருக்க). கையின் வெப்பத்தால் block நீளும் – thermal stabilization-க்கு நேரம் கொடுங்கள். Assumptions: metric steel gauge blocks, Mitutoyo Series 516 103-block set (1.005; 1.01–1.49; 0.5–24.5; 25–100 mm); உங்கள் set-ன் அளவுகள் வேறாக இருக்கலாம்; reel drawing schematic. VMC operator-கள் stack size-ஐ எழுதி, கூட்டிச் சரிபார்த்த பிறகு பயன்படுத்துங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #GaugeBlocks #PrecisionMeasurement
