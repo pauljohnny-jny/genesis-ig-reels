@@ -26,6 +26,58 @@ def chip(x, y, w, lab, t, col="#fff", stroke=LINE):
 #   Reel 19 – Mitutoyo vernier caliper, 0.02 mm graduation: reading = main scale + coinciding vernier line × 0.02
 #     → 16 + 12 × 0.02 = 16.24 mm.
 #   All drawings schematic; values are examples.
+# ---- Reel 56 rev 2 diagrams (reviewer GENESIS-20261203-CHANGE-56): true clockwise 0–100 dial with the pointer at 35
+# (35 × 3.6° = 126° clockwise from top zero), and true 0.02 mm vernier geometry (50 vernier divisions over 49 main mm,
+# division 0.98 mm; Mitutoyo E11003 pp.18–20), shown as a cropped overview plus a magnified view of lines 10–14.
+import math as _m
+def _dial56(cx=215, cy=275, r=150):
+    o = [f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#0A2236" stroke="{LINE}" stroke-width="4"/>', '<g stroke="#7FA6C4">']
+    for k in range(100):
+        L = 22 if k % 10 == 0 else (15 if k % 5 == 0 else 9)
+        w = 3 if k % 5 == 0 else 2
+        o.append(f'<path d="M{cx} {cy - r + 6}V{cy - r + 6 + L}" stroke-width="{w}" transform="rotate({k*3.6:.1f} {cx} {cy})"/>')
+    o.append('</g><g style="font:700 20px Inter" fill="#fff" text-anchor="middle">')
+    for v in range(0, 100, 10):
+        a = _m.radians(v * 3.6); rr = r - 46
+        o.append(f'<text x="{cx + rr*_m.sin(a):.1f}" y="{cy - rr*_m.cos(a) + 7:.1f}">{v}</text>')
+    o.append('</g>')
+    o.append(f'<circle cx="{cx}" cy="{cy - 48}" r="24" fill="#123A57" stroke="{LINE}" stroke-width="2"/>'
+             f'<text x="{cx}" y="{cy - 38}" text-anchor="middle" style="font:700 26px Inter" fill="{OR}">1</text>')
+    a = _m.radians(126); tx, ty = cx + (r - 14)*_m.sin(a), cy - (r - 14)*_m.cos(a)
+    o.append(f'<path d="M{cx} {cy}L{tx:.1f} {ty:.1f}" stroke="{OR}" stroke-width="6" stroke-linecap="round"/><circle cx="{cx}" cy="{cy}" r="11" fill="{OR}"/>')
+    mx, my = cx + (r + 26)*_m.sin(a), cy - (r + 26)*_m.cos(a) + 8
+    o.append(f'<text class="a" data-t="0.3" x="{mx:.1f}" y="{my:.1f}" text-anchor="middle" style="font:800 26px Inter" fill="{OR}">35</text>')
+    o.append(f'<text x="{cx}" y="{cy + r + 40}" text-anchor="middle" style="font:600 20px Plex" fill="#BFD6E8">SMALL DIAL = COUNTER (1)</text>')
+    return ''.join(o)
+def _vern56():
+    o = []
+    s1, x1, m0 = 34, 70, 14            # overview: 34 px per mm, main 14…33 mm
+    X = lambda mm: x1 + (mm - m0)*s1
+    o.append(f'<rect x="40" y="70" width="698" height="62" fill="#123A57" stroke="{LINE}" stroke-width="2"/>')
+    o.append('<g stroke="#fff" stroke-width="2">' + ''.join(f'<path d="M{X(mm):.1f} 132V{104 if mm % 5 else 92}"/>' for mm in range(14, 34)) + '</g>')
+    o.append('<g style="font:600 18px Plex" fill="#BFD6E8" text-anchor="middle">' + ''.join(f'<text x="{X(mm):.1f}" y="88">{mm}</text>' for mm in (16, 20, 25, 30)) + '</g>')
+    o.append(f'<rect x="{X(16.24)-14:.1f}" y="132" width="{X(16.24+17*0.98)-X(16.24)+28:.1f}" height="50" fill="#0A2236" stroke="{OR}" stroke-width="2"/>')
+    o.append(f'<g stroke="{OR}" stroke-width="2">' + ''.join(f'<path d="M{X(16.24+k*0.98):.1f} 132V{158 if k % 5 else 168}"/>' for k in range(18)) + '</g>')
+    o.append(f'<text x="{X(16.24):.1f}" y="200" text-anchor="middle" style="font:700 18px Inter" fill="{OR}">0</text>')
+    o.append(f'<text class="a" data-t="0.2" x="{X(16.24)+10:.1f}" y="226" style="font:700 20px Inter" fill="{OR}">0 between 16 and 17 → 16 + …</text>')
+    # magnified view of vernier lines 10–14 around main 26…30 mm (160 px per mm)
+    s2, x2 = 160, 70
+    Z = lambda mm: x2 + (mm - 26)*s2
+    o.append(f'<text x="40" y="262" style="font:600 18px Plex" fill="#9FC3DD">MAGNIFIED: VERNIER LINES 10–14</text>')
+    o.append(f'<rect x="40" y="272" width="698" height="56" fill="#123A57" stroke="{LINE}" stroke-width="2"/>')
+    o.append('<g stroke="#fff" stroke-width="3">' + ''.join(f'<path d="M{Z(mm):.1f} 328V292"/>' for mm in range(26, 31)) + '</g>')
+    o.append('<g style="font:600 16px Plex" fill="#BFD6E8" text-anchor="middle">' + ''.join(f'<text x="{Z(mm)+18:.1f}" y="292">{mm}</text>' for mm in range(26, 31)) + '</g>')
+    o.append(f'<rect x="40" y="328" width="698" height="56" fill="#0A2236" stroke="{OR}" stroke-width="2"/>')
+    for k in range(10, 15):
+        x = Z(16.24 + k*0.98)
+        o.append(f'<path d="M{x:.1f} 328V364" stroke="{OR}" stroke-width="3"/><text x="{x:.1f}" y="380" text-anchor="middle" style="font:600 14px Plex" fill="#F5C48A">{k}</text>')
+    xg = Z(28.0)
+    o.append(f'<path class="pulse" data-t="0.4" d="M{xg:.1f} 286V368" stroke="{GRN}" stroke-width="4"/>')
+    o.append(f'<text class="a" data-t="0.4" x="{xg+12:.1f}" y="404" style="font:700 18px Inter" fill="{GRN}">12th LINE = MAIN 28 (ALIGNED)</text>')
+    return ''.join(o)
+DIAL56 = _dial56()
+VERN56 = _vern56()
+
 H56 = dict(hook="M10 × 1.5 tap drill = ?", hsize=70, hook2="3 வினாடியில் பதில்? (cut tap)", h2size=44, s=0, e=4.2, svg=f'''
 <text class="fig" x="24" y="44">RECAP QUIZ · 1 OF 3</text><text class="fig" x="754" y="44" text-anchor="end" style="fill:{OR}">METRIC COARSE</text>
 <circle class="until" data-end="3.0" cx="389" cy="250" r="140" fill="none" stroke="#2E5878" stroke-width="18"/>
@@ -47,18 +99,11 @@ R56 = dict(id="56", slug="Recap_Quiz_Tap_Dial_Vernier", scenes=[
 <g class="a" data-t="0.9">{box(40, 210, 698, 110, RED, 3)}<text x="66" y="258" style="font:700 30px Inter" fill="#fff">Ø10 DRILL</text>
 <text x="66" y="300" style="font:600 24px Plex" fill="#BFD6E8">NO MATERIAL LEFT FOR THE THREAD</text></g>{cross(690, 265, 1.1)}
 <text class="m a" data-t="1.4" x="389" y="390" text-anchor="middle" style="font-size:22px">FORMING TAP: LARGER DRILL · MAKER'S CHART</text>
-<text class="m a" data-t="1.4" x="389" y="440" text-anchor="middle" style="font-size:20px">DORMER PRAMET PRE-DRILL GUIDE · SCHEMATIC</text>''',
+<text class="m a" data-t="1.4" x="389" y="440" text-anchor="middle" style="font-size:20px">RULE OF THUMB · DORMER PRAMET PRE-DRILL GUIDE</text>''',
       body="Cut tap-க்கு drill = D − P. Forming tap-க்கு tap maker chart பாருங்கள்.", body_t=1.7),
  dict(s=10.6, e=16.8, tag="QUIZ 2  /  03", title="Counter 1, pointer 35", tsize=64, sub="= 1.35 mm", ssize=54,
       svg=fig("DIAL INDICATOR · 0.01 mm · 1 mm/REV", "REEL 20", orange=True) + f'''
-<circle cx="230" cy="270" r="170" fill="#0A2236" stroke="{LINE}" stroke-width="4"/>
-<g stroke="#7FA6C4" stroke-width="3">{"".join(f'<path d="M230 110V{124 if k % 5 else 134}" transform="rotate({k*7.2} 230 270)"/>' for k in range(50))}</g>
-<text x="230" y="155" text-anchor="middle" style="font:700 24px Inter" fill="#fff">0</text>
-<circle cx="230" cy="345" r="36" fill="#123A57" stroke="{LINE}" stroke-width="2"/>
-<text x="230" y="356" text-anchor="middle" style="font:700 30px Inter" fill="{OR}">1</text>
-<text x="230" y="404" text-anchor="middle" style="font:600 18px Plex" fill="#BFD6E8">COUNTER</text>
-<g class="rock" data-cx="230" data-cy="270" data-off="252" data-amp="0" data-per="1"><path d="M230 270V130" stroke="{OR}" stroke-width="6" stroke-linecap="round"/></g>
-<circle cx="230" cy="270" r="12" fill="{OR}"/>
+{DIAL56}
 <g class="a" data-t="0.6">{box(440, 120, 300, 300, OR, 3)}
 <text x="590" y="180" text-anchor="middle" style="font:700 26px Inter" fill="#fff">COUNTER × 1 mm</text>
 <text x="590" y="222" text-anchor="middle" class="mo" style="font-size:26px">1 × 1 = 1.00</text>
@@ -69,17 +114,9 @@ R56 = dict(id="56", slug="Recap_Quiz_Tap_Dial_Vernier", scenes=[
       body="Pointer மட்டும் படித்தால் 0.35 என்று தவறு; counter-ஐயும் சேர்த்து 1.35 mm.", body_t=1.7),
  dict(s=16.8, e=22.8, tag="QUIZ 3  /  04", title="Vernier: 16 + 12th line", tsize=60, sub="16 + 12 × 0.02 = 16.24", ssize=48,
       svg=fig("VERNIER CALIPER · 0.02 mm", "REEL 19", orange=True) + f'''
-<rect x="40" y="90" width="698" height="90" fill="#123A57" stroke="{LINE}" stroke-width="2"/>
-<g stroke="#fff" stroke-width="2">{"".join(f'<path d="M{60+k*34} 180V{150 if k % 5 else 130}"/>' for k in range(21))}</g>
-<g style="font:600 20px Plex" fill="#BFD6E8"><text x="60" y="120" text-anchor="middle">10</text><text x="230" y="120" text-anchor="middle">15</text><text x="400" y="120" text-anchor="middle">20</text></g>
-<rect x="250" y="180" width="460" height="90" fill="#0A2236" stroke="{OR}" stroke-width="2"/>
-<g stroke="{OR}" stroke-width="2">{"".join(f'<path d="M{264+k*16} 180V{205 if k % 5 else 222}"/>' for k in range(26))}</g>
-<path d="M264 180V230" stroke="{OR}" stroke-width="4"/><text x="264" y="256" text-anchor="middle" style="font:700 20px Inter" fill="{OR}">0</text>
-<path class="pulse" data-t="0.3" d="M456 150V230" stroke="{GRN}" stroke-width="5"/>
-<text class="a" data-t="0.3" x="456" y="256" text-anchor="middle" style="font:700 20px Inter" fill="{GRN}">12th</text>
-<g class="a" data-t="0.8">{box(40, 300, 698, 120, GRN, 3)}<text x="66" y="346" style="font:700 28px Inter" fill="#fff">MAIN 16 + 12 × 0.02</text>
-<text x="66" y="396" class="mo" style="font-size:30px;fill:{GRN}">= 16.24 mm  (NOT 16.12)</text></g>
-<text class="m a" data-t="1.2" x="389" y="480" text-anchor="middle" style="font-size:20px">MITUTOYO 0.02 mm VERNIER · EXAMPLE · SCHEMATIC</text>''',
+{VERN56}
+<g class="a" data-t="0.8">{box(40, 414, 698, 66, GRN, 3)}<text x="66" y="457" class="mo" style="font-size:28px;fill:{GRN}">16 + 12 × 0.02 = 16.24 mm  (NOT 16.12)</text></g>
+<text class="m a" data-t="1.2" x="389" y="505" text-anchor="middle" style="font-size:18px">MITUTOYO 0.02 mm VERNIER · 50 DIV = 49 mm · CROPPED VIEW</text>''',
       body="ஒத்துப்போகும் கோடு × 0.02 mm; 0.01 என்று எடுத்தால் 16.12 – தவறு.", body_t=1.7),
  dict(s=22.8, e=28.2, tag="REMEMBER  /  05", title="3 answers", tsize=80, sub="8.5 · 1.35 · 16.24 mm", ssize=50,
       svg=fig("RECAP") + chip(40, 66, 214, "D − P = 8.5", 0.1, OR, OR) + chip(282, 66, 214, "1 + 0.35", 0.2, OR, OR)

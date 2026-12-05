@@ -1,0 +1,7 @@
+Face mill on the centre line? Face milling-ல் cutter-ஐ workpiece-க்கு மேல் எங்கே வைப்பது.
+
+Sandvik Coromant-படி: cutter-ஐ off-centre வையுங்கள் – entry-ல் தடிமனான chip, exit-ல் மெல்லிய chip (down milling); cutting force திசை சீராக இருக்கும், vibration குறையும். Cutter centre line-ல் symmetrical-ஆக இருந்தால் exit-ல் தடிமனான chips, vibration அபாயம் அதிகம். Cutter Ø (Dc), width of cut ae-ஐ விட 20–50% பெரியதாக: Dc = 1.2–1.5 × ae. உதாரணம்: ae 80 mm → 1.2 × 80 = 96, 1.5 × 80 = 120 → Ø100 cutter (100 ÷ 80 = 1.25). கூடுதல் விவரம்: கிடைக்கும் spindle power-ம் cutter pitch தேர்வைப் பாதிக்கும் (Sandvik). Assumptions: VMC, M03 (மேலிருந்து பார்க்க clockwise), right-hand face mill, top view; 8 mm offset ஒரு உதாரணம் மட்டும்; உங்கள் tool maker-ன் data-வைப் பாருங்கள்; reel drawing schematic, அளவுக்கு வரையப்படவில்லை. VMC operator-கள் program-ல் cutter path centre line-ல் அல்ல, off-centre-ல் இருக்கிறதா என்று பாருங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #FaceMilling #CNCMachining
