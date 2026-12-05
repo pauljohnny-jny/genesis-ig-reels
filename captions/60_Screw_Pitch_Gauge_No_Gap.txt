@@ -1,0 +1,7 @@
+Gap = wrong pitch. Screw pitch gauge-ல் thread pitch-ஐக் கண்டுபிடிப்பது எப்படி.
+
+Starrett-படி screw pitch gauge-ன் ஒவ்வொரு leaf-லும் ஒரு குறிப்பிட்ட pitch-க்கான teeth இருக்கும்; அந்த pitch leaf-ல் குறிக்கப்பட்டிருக்கும். Thread மேல் leaf-களை ஒவ்வொன்றாக வைத்துப் பாருங்கள்: எல்லா teeth-ம் இடைவெளி இல்லாமல் thread-ல் அமர்ந்து, ஒளியில் பார்க்கும்போது இடைவெளி தெரியாத leaf-ல் உள்ள எண்ணே pitch. உதாரணம்: M8 bolt-ல் 1.5 leaf வைத்தால் இடைவெளி தெரியும்; 1.25 leaf இடைவெளி இல்லாமல் அமரும் → M8 × 1.25 (coarse). Metric leaf = pitch mm (ஒரு crest-ல் இருந்து அடுத்த crest வரை); inch leaf = threads per inch (TPI). கூடுதல் விவரம்: 20 TPI = 25.4 ÷ 20 = 1.27 mm – 1.25-க்கு மிக அருகில்; ஒரு pitch-க்கு 0.02 mm வேறுபாடு, 10 pitch-ல் 10 × 0.02 = 0.2 mm. எனவே 2–3 threads-ல் மட்டும் அல்ல, leaf-ன் முழு நீளத்திலும் பாருங்கள்; metric thread-க்கு metric set பயன்படுத்துங்கள். Pitch gauge pitch-ஐ அடையாளம் காட்டும் மட்டும்; thread accept செய்ய GO / NOT GO thread gauge. Assumptions: ISO metric 60° thread, Mitutoyo 188-122 போன்ற metric set (0.4–7 mm leaves); reel drawing schematic, அளவுக்கு வரையப்படவில்லை. VMC operator-கள் தெரியாத thread-ஐ tap அல்லது gauge எடுக்கும் முன் pitch gauge-ஆல் உறுதிசெய்யுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #ThreadGauge #PrecisionMeasurement
