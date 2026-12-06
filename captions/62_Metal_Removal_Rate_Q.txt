@@ -1,0 +1,7 @@
+Q = 20 000 cm³/min? Milling-ல் metal removal rate (Q) கணக்கிடுவது எப்படி.
+
+Sandvik Coromant milling formula-படி: Q = ap × ae × vf ÷ 1000 (cm³/min). ap = axial depth of cut (mm), ae = radial depth of cut / width of cut (mm), vf = table feed (mm/min). உதாரணம்: ap 2 mm, ae 20 mm, vf 500 mm/min → 2 × 20 × 500 = 20 000 mm³/min; ÷ 1000 → Q = 20 cm³/min. ÷ 1000 மறந்தால் 20 000 cm³/min என்று 1000 மடங்கு தவறான பதில் வரும் (1 cm³ = 1000 mm³). கூடுதல் விவரம்: ap 4 × ae 10 × vf 500 ÷ 1000 = 20 – வேறு cut, அதே Q; ap 2 × ae 20 × vf 1000 ÷ 1000 = 40 – vf இரண்டு மடங்கு என்றால் Q-ம் இரண்டு மடங்கு. Assumptions: metric units; மதிப்புகள் கணக்கு உதாரணங்கள் மட்டும், cutting data பரிந்துரை அல்ல – cutting data-க்கு tool maker-ன் பரிந்துரையைப் பாருங்கள்; reel drawing schematic. VMC operator-கள் interview-ல் முதலில் units சொல்லி, பிறகு கணக்கைக் காட்டுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCMilling #CNCMachining
