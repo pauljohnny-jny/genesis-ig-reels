@@ -13,6 +13,11 @@ def chip(x, y, w, lab, t, col="#fff", stroke=LINE):
 
 
 # =====================================================================================================
+# Rev 2 (reviewer GENESIS-20261208-REVIEW-65-7463ffd2, changes required): E12024 p.7 Before Use item 3 asterisk:
+#   "Only for 0-25mm range micrometers." The face-to-face 1.5–2 turn zero check is now labelled 0–25 mm (ratchet stop)
+#   in scene 3 and the caption; larger ranges use a setting standard (Reel 55), faces are not closed. Hook option B no
+#   longer gives numeric turns for measuring a part ("CONSTANT FORCE"); follow the exact model's manual. Verified again
+#   9 Dec 2026 from the E12024 and E11003 PDFs (text-extracted through the Composio workbench).
 # REEL 65: Micrometer constant-force device – close the spindle with the ratchet / friction thimble, not with hand force
 # on the thimble. Target 28.2 s. CTA: SAVE. Hook format: (2) countdown quiz. Options considered:
 #   "Thimble or ratchet?" (countdown quiz; chosen: the spindle already closing on the part at frame 1, 3-2-1 ring with
@@ -61,7 +66,7 @@ H65 = dict(hook="Thimble or ratchet?", hsize=82, hook2="3 வினாடிய�
 <rect x="40" y="610" width="330" height="110" rx="18" fill="#123A57" stroke="{LINE}" stroke-width="3"/><text x="205" y="660" text-anchor="middle">A  THIMBLE</text>
 <text x="205" y="700" text-anchor="middle" style="font:600 24px Inter" fill="#9FC3DD">TIGHT BY HAND</text>
 <rect x="408" y="610" width="330" height="110" rx="18" fill="#123A57" stroke="{LINE}" stroke-width="3"/><text x="573" y="660" text-anchor="middle">B  RATCHET</text>
-<text x="573" y="700" text-anchor="middle" style="font:600 24px Inter" fill="#9FC3DD">1.5–2 TURNS</text></g>''')
+<text x="573" y="700" text-anchor="middle" style="font:600 24px Inter" fill="#9FC3DD">CONSTANT FORCE</text></g>''')
 
 R65 = dict(id="65", slug="Micrometer_Ratchet_Constant_Force", scenes=[
  H65,
@@ -74,12 +79,12 @@ R65 = dict(id="65", slug="Micrometer_Ratchet_Constant_Force", scenes=[
           + code(40, 370, [[("6. USE THE CONSTANT-FORCE DEVICE", GRN)], [("8. NO EXCESSIVE FORCE ON THIMBLE", RED)]],
                  t0=1.0, dt=0.5, size=24, lh=44, w=698),
       body="Thimble-ஐக் கையால் இறுக்க வேண்டாம்; ratchet-ஐச் சுழற்றுங்கள்.", body_t=2.2),
- dict(s=11.2, e=17.0, tag="CHECK  /  03", title="Zero check: 1.5–2 turns", tsize=66, sub="Ratchet, 3 to 5 times", ssize=50,
-      svg=fig("MITUTOYO E12024 · OUTSIDE MICROMETER", "pp.6–7", orange=True) + f'''
+ dict(s=11.2, e=17.0, tag="CHECK  /  03", title="0–25 mm zero check", tsize=70, sub="Ratchet stop: 1.5–2 turns", ssize=46,
+      svg=fig("MITUTOYO E12024 p.7 · 0–25 mm ONLY", "RATCHET STOP", orange=True) + f'''
 {checkrow(110, 1, "Faces clean (lint-free paper)", "Anvil, spindle faces-ஐத் துடையுங்கள்", 0.2)}
-{checkrow(220, 2, "Close slowly", "மெதுவாகத் தொடச் செய்யுங்கள்", 0.6)}
-{checkrow(330, 3, "Ratchet 1.5–2 turns", "Constant pressure", 1.0)}
-{checkrow(440, 4, "Repeat 3–5 times: zero?", "Zero-point check", 1.4)}''',
+{checkrow(220, 2, "0–25 mm: close faces slowly", "மெதுவாகத் தொடச் செய்யுங்கள்", 0.6)}
+{checkrow(330, 3, "Ratchet 1.5–2 turns, 3–5 times", "Zero-point check", 1.0)}
+{checkrow(440, 4, "25 mm+: setting standard", "Faces-ஐ மூட வேண்டாம்; manual பாருங்கள்", 1.4)}''',
       body="Rough-ஆக அழுத்தினால் accuracy பாதிக்கலாம் (Mitutoyo).", body_t=2.2),
  dict(s=17.0, e=22.8, tag="INTERVIEW  /  04", title="3 types of device", tsize=76, sub="All give constant force", ssize=48,
       svg=fig("FORCE LIMITING DEVICE", "MITUTOYO E11003 p.7", orange=True) + code(40, 70, [
