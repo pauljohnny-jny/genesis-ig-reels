@@ -1,0 +1,7 @@
+Ratchet: once or 5–6 times? Holtest (bore micrometer)-ல் சரியான measuring force கொடுப்பது எப்படி.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.4)-படி, Holtest (two-point / three-point bore micrometer): measuring face-ஐ workpiece-ல் லேசாகத் தொடச் செய்து அப்படியே பிடியுங்கள்; பிறகு ratchet-ஐ 5 முதல் 6 முறை இயக்குங்கள் (2 முதல் 3 turns) – இதனால் constant force கிடைக்கும். ஒரு click-ல் நிறுத்தி read செய்வது இந்த முறை அல்ல. Before use: contact surfaces-ல் dust, dirt-ஐத் துடையுங்கள்; thimble முழு range-லும் சீராகச் சுழல்கிறதா, anvils சிக்காமல் உள்ளே வெளியே நகர்கின்றனவா என்று பாருங்கள்; calibrated master gauge (பயன்படுத்தினால்) மூலம் initial setting செய்யுங்கள்; anvil-ன் tip-ல் மட்டும் அளந்தால், zero-வையும் அதே tip position-ல் அமையுங்கள். கூடுதல் விவரம்: anvil bearing surfaces-ஐ அடி படாமல் பாதுகாக்கவும்; measuring range-க்குள் மட்டும் அளவுங்கள்; கீழே விழுந்தாலோ பலமாக அடிபட்டாலோ பயன்படுத்தாமல் repair-க்கு அனுப்புங்கள். இது outside micrometer-ன் 0–25 mm zero check (Reel 65: 1.5–2 turns, 3–5 முறை) அல்ல – வேறு instrument, வேறு procedure. Assumptions: Mitutoyo Holtest; உங்கள் model-ன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic, anvil நகர்வு பெரிதாகக் காட்டப்பட்டுள்ளது (exaggerated for visibility). VMC operator-கள் ஒவ்வொரு bore reading-ஐயும் அதே முறையில், அதே force-உடன் எடுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #BoreMeasurement #PrecisionMeasurement

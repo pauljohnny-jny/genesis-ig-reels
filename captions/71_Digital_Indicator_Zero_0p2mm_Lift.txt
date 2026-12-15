@@ -1,0 +1,7 @@
+Zeroed at the stroke end? Digital (Digimatic) indicator-ல் zero அல்லது preset எங்கே அமைப்பது.
+
+Mitutoyo Quick Guide to Measurement (E11003, p.30)-படி: Digimatic indicator-ல் stroke முடிவில் இருந்து 0.2 mm range-க்குள் accuracy specification உறுதி செய்யப்படவில்லை. எனவே zero point அமைக்கும்போதோ ஒரு மதிப்பை preset செய்யும்போதோ spindle-ஐ stroke முடிவில் இருந்து குறைந்தது 0.2 mm உயர்த்திய (lift) நிலையில் செய்யுங்கள். உதாரணம்: spindle 0.10 mm மட்டும் உயர்த்தி zero செய்தால் அது 0.2 mm range-க்குள் – தவறு; 0.30 mm உயர்த்தி zero அல்லது preset செய்தால் சரி. கூடுதல் விவரம்: அதே பக்கத்தில் – அளக்கும் முன் spindle-ஐ மேலும் கீழும் நகர்த்தி அது சீராக நகர்கிறதா, zero point நிலையாக இருக்கிறதா என்று பாருங்கள். Assumptions: Mitutoyo Digimatic indicator; 0.10 / 0.30 mm உதாரண மதிப்புகள் மட்டும்; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic, 0.2 mm பகுதி பெரிதாகக் காட்டப்பட்டுள்ளது (exaggerated for visibility). VMC operator-கள் ZERO அழுத்தும் முன் spindle stroke முடிவில் இல்லை என்பதை உறுதிசெய்யுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #DialIndicator #PrecisionMeasurement

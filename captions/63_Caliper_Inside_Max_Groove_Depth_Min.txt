@@ -1,0 +1,7 @@
+Inside Ø: max or min? Caliper-ல் inside diameter, groove width, depth அளக்கும்போது எந்த reading-ஐப் படிப்பது.
+
+Mitutoyo Quick Guide to Measurement (E11003, p.21)-படி: inside jaws-ஐ முடிந்தவரை ஆழமாக நுழைத்து அளவுங்கள்; inside diameter-க்கு அதிகபட்ச (maximum) reading; groove width மற்றும் depth-க்கு குறைந்தபட்ச (minimum) reading. காரணம்: jaws bore-ன் centre-ல் இல்லையென்றால் ஒரு chord அளக்கப்படும் – அது Ø-ஐ விடச் சிறியது: L = 2√(R² − e²) (e = centre-ல் இருந்து offset). உதாரணம்: Ø20 bore, e 2 mm → 2√(10² − 2²) ≈ 19.60; e 0 → 20.00 = max. Groove அல்லது depth-ல் jaws / depth bar சாய்ந்தால் அளவு கூடும், அதனால் min. கூடுதல் விவரம்: மிகச் சிறிய hole-ல் knife-edge jaws-ன் தடிமன் காரணமாக structural error வரலாம் (Mitutoyo E11003 p.20). Assumptions: metric caliper; Ø20, e 2 mm உதாரண மதிப்புகள் மட்டும்; drawing tolerance-ஏ final; reel drawing schematic, offset பெரிதாகக் காட்டப்பட்டுள்ளது (exaggerated for visibility). VMC operator-கள் bore-ல் jaws-ஐ மெதுவாக அசைத்து max reading-ஐப் பதிவு செய்யுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #PrecisionMeasurement #CNCMachining
