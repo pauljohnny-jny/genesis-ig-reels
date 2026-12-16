@@ -1,0 +1,7 @@
+Caliper beam: oil it or not? Dial caliper-ஐப் பயன்படுத்தும் முன் beam-ஐ எப்படித் தயார் செய்வது.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.10, Dial Calipers, Before Use 1)-படி: beam-ன் reference surface-ஐ சிறிதளவு micrometer oil (Order No.207000) கொண்டு துடையுங்கள். பதில் B; oil இல்லாமல் உலர்ந்த beam (A) இந்த step அல்ல. Before Use 2: slider-ஐ main beam முழுவதும் நகர்த்தி, jamming இல்லாமல் சீராக நகர்கிறதா என்று பாருங்கள். Before Use 3: measuring faces-ஐச் சுத்தம் செய்து மூடி, zero point-ஐச் சரிபாருங்கள் (light check – Reel 80). கூடுதல் விவரம்: Vernier caliper பக்கத்திலும் (p.11) இதே Before Use steps உள்ளன; During Use 1 – parallax தவிர்க்க dial-ஐ நேர் மேலிருந்து படியுங்கள். Assumptions: Mitutoyo dial caliper; "small amount" தவிர oil அளவை source கொடுக்கவில்லை, அதனால் இங்கு எண் எதுவும் சொல்லப்படவில்லை; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic. VMC operator-கள் shift தொடக்கத்தில் beam, slider, zero – மூன்றையும் சரிபார்த்த பிறகே அளவுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #Caliper #PrecisionMeasurement
