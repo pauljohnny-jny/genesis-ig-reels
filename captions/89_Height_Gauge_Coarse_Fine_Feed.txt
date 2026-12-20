@@ -1,0 +1,7 @@
+Fine feed: push or pull? Digimatic height gauge-ன் slider feed wheel-ல் coarse feed, fine feed-ஐ எப்படித் தேர்வு செய்வது.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.14, Digimatic Height Gages, Fig. 2)-படி: coarse feed-க்கு handle-ஐ உள்ளே தள்ளி (push in) முழு wheel-ஐயும் சுழற்றுங்கள்; fine feed-க்கு handle-ஐ வெளியே இழுத்து (pull out) அதன் sleeve-ஐச் சுழற்றுங்கள். பதில் B. During Use 1: அளக்கும்போது constant measuring force கொடுக்க feed wheel-ஐ மெதுவாகச் சுழற்றுங்கள். கூடுதல் விவரம்: Before Use 1, 4 – scriber-ஐ main column-க்கு முடிந்தவரை அருகில் அமையுங்கள்; slider-ஐ அதன் range முழுவதும் நகர்த்தி jamming இல்லாமல் சீராக நகர்கிறதா என்று பாருங்கள். Scriber light touch, base lift பற்றி Reel 67-ல் உள்ளது. Assumptions: Mitutoyo Digimatic height gauge; coarse/fine switch இந்த model பக்கத்தில் மட்டும் விளக்கப்பட்டுள்ளது – வேறு model அல்லது maker என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; "மெதுவாக" என்பதற்கு source எந்த வேக மதிப்பையும் கொடுக்கவில்லை; reel drawing schematic. VMC operator-கள் scriber-ஐ part அருகே கொண்டு வந்த பிறகு fine feed-க்கு மாற்றி மெதுவாகச் சுழற்றுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #HeightGauge #PrecisionMeasurement
