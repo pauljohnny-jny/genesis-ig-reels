@@ -1,0 +1,7 @@
+Ø50 bore: F500 or F300? Bore உள்ளே circular milling செய்யும்போது program-ல் எந்த feed கொடுக்க வேண்டும்.
+
+Sandvik Coromant Threading Application guide (C-2920:031, p.42, p.117)-படி: பெரும்பாலான milling machine-களில் F என்பது spindle centre line-ன் feed. Bore உள்ளே, cutter-ன் edge (periphery) அதன் centre-ஐ விட வேகமாக நகரும். அதனால் centre feed: vf = vfm × (Dm − Dcap) / Dm. உதாரணம்: bore Dm 50 mm, cutter Dcap 20 mm, edge feed vfm 500 mm/min → vf = 500 × (50 − 20) / 50 = 300 mm/min. பதில் F300. F500-ஐ centre feed ஆகக் கொடுத்தால் edge feed = 500 × 50 / 30 = 833 mm/min. கூடுதல் விவரம்: வெளியே (boss, external) circular milling-க்கு vf = vfm × (Dm + Dcap) / Dm. Assumptions: G94 (mm/min), 2-axis circular path, Dm = முடிந்த bore Ø, Dcap = cut depth-ல் cutter Ø; formula guide-ன் thread milling பக்கத்தில் உள்ளது, 2-axis bore milling-க்கும் அதே centre-path geometry; 500 mm/min உதாரண மதிப்பு மட்டும், cutting data அல்ல; சில control அல்லது CAM இந்தத் திருத்தத்தைத் தானாகச் செய்யலாம் – இரண்டு முறை குறைக்காமல் இருக்க manual-ஐப் பாருங்கள். VMC operator-கள் bore finishing program-ல் F மதிப்பு edge-க்கானதா, centre-க்கானதா என்று சரிபாருங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #CNCMilling #CNCProgramming
