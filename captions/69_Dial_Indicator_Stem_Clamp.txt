@@ -1,0 +1,7 @@
+Stem clamped too tight? Dial indicator-ன் stem-ஐ holder-ல் சரியாக clamp செய்வது எப்படி.
+
+Mitutoyo Quick Guide to Measurement (E11003, p.30)-படி: stem mounting-ல் அதிக clamping torque கொடுத்தால் spindle நகர்வு பாதிக்கலாம். Mitutoyo ø8 mm stem indicator-க்கு: mounting hole ø8 G7; clamping screw M4 முதல் M6 வரை; stem-ன் கீழ் முனையில் இருந்து 8 mm அல்லது அதற்கு மேல் தள்ளி clamp செய்யுங்கள்; ஒரு M5 screw-ஆல் clamp செய்தால் maximum clamping torque 150 N·cm (= 1.5 N·m). Spindle, measuring face-க்கு செங்குத்தாக (perpendicular) இருக்க வேண்டும் – அதிகம் சாய்ந்தால் measurement error வரலாம். அளக்கும் முன் spindle-ஐ மேலும் கீழும் நகர்த்தி அது சீராக நகர்கிறதா, zero point நிலையாக இருக்கிறதா என்று பாருங்கள். Spindle-க்கு oil போட வேண்டாம் (தூசி சேரும்); நகர்வு சரியில்லை என்றால் dry அல்லது alcohol cloth-ஆல் துடையுங்கள். கூடுதல் விவரம்: indicator-ஐ lateral (பக்கவாட்டில்) அல்லது upside-down நிலையில் வைத்தால் measuring force vertical நிலையை விடக் குறைவு – அப்போது operation மற்றும் repeatability-ஐச் சரிபாருங்கள் (E11003 p.31). Assumptions: Mitutoyo ø8 mm stem dial / digital indicator; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; over-tightening-க்கு எந்த error மதிப்பும் சொல்லப்படவில்லை; reel drawing schematic. VMC operator-கள் indicator-ஐ magnetic base அல்லது holder-ல் பொருத்திய பின், spindle நகர்வு மற்றும் zero-வைச் சரிபார்த்தே reading எடுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #DialIndicator #PrecisionMeasurement

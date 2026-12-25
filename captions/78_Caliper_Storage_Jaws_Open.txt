@@ -1,0 +1,7 @@
+Caliper storage: A or B? வேலை முடிந்ததும் caliper-ஐ சரியாக store செய்வது எப்படி.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.8, ABSOLUTE Coolant Proof Calipers, After Use 2)-படி: outside measuring jaws-ஐ சுமார் 0.2 முதல் 2 mm திறந்து, locking screw-ஐ இறுக்காமல் விட்டு, பிறகு store செய்யுங்கள். பதில் B; jaws-ஐ மூடி, screw-ஐ lock செய்து (A) வைப்பது இந்த முறை அல்ல. After Use 4: நீண்ட நாள் store செய்தால் battery-ஐ எடுத்துவிடுங்கள். கூடுதல் விவரம்: After Use 1 – damage இருக்கிறதா என்று பார்த்து, இருந்தால் repair அல்லது replacement; instrument-ஐச் சுத்தம் செய்யுங்கள்; soluble cutting oil பயன்படும் இடத்தில் பயன்படுத்தினால், சுத்தம் செய்த பிறகு rust prevention treatment செய்யுங்கள். After Use 3 – அதிக வெப்பம், ஈரப்பதம், dust, oil mist இல்லாத அறையில் வையுங்கள். Micrometer storage (Reel 68) வேறு instrument – அதன் manual-ன் gap-ஐப் பின்பற்றுங்கள். Assumptions: Mitutoyo ABSOLUTE Coolant Proof caliper; gap-க்கான காரணத்தை source சொல்லவில்லை, அதனால் இங்கு காரணம் சொல்லப்படவில்லை; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic, gap பெரிதாகக் காட்டப்பட்டுள்ளது (exaggerated for visibility). VMC operator-கள் shift முடிவில் caliper jaws-ஐத் திறந்து, locking screw-ஐ இறுக்காமல் store செய்யுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #Caliper #PrecisionMeasurement

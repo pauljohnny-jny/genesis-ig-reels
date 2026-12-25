@@ -1,0 +1,7 @@
+6.24 or 6.25? Micrometer-ல் parallax error இல்லாமல் thimble reading படிப்பது எப்படி.
+
+Mitutoyo Quick Guide to Measurement (E11003, p.10)-படி: thimble graduations-ஐப் படிக்கும்போது index (fiducial) line-ஐ நேராகப் பாருங்கள்; கோணத்தில் பார்த்தால் parallax error காரணமாக சரியான alignment-ஐப் படிக்க முடியாது. Thimble lines, index line-ஐ விட உயரத்தில் இருப்பதால், கோணத்தில் பார்க்கும்போது பக்கத்து line ஒத்துப்போவது போல் தெரியும். உதாரணம்: sleeve 6.00 + thimble 25 × 0.01 mm = 6.25 mm; ஒரு line தவறினால் 6.24 mm (0.01 mm தவறு). கூடுதல் விவரம்: vernier caliper-லும் vernier line-ஐ நேராகப் பாருங்கள் – JIS, scale step height-ஐ 0.3 mm-க்குள் வரையறுக்கிறது (Mitutoyo E11003 p.21); dial caliper, height gauge-ஐ நேர் மேலிருந்து படியுங்கள் (Mitutoyo E12024). Assumptions: metric 0.01 mm micrometer, 0.5 mm line தெரியவில்லை; 6.25 / 6.24 உதாரண மதிப்புகள்; shift அளவு பார்க்கும் கோணத்தைப் பொறுத்தது; reel drawing schematic, exaggerated for visibility. VMC operator-கள் கண்ணை index line-க்கு நேராக வைத்த பிறகே reading எழுதுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #Micrometer #PrecisionMeasurement

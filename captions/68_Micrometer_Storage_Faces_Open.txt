@@ -1,0 +1,7 @@
+Stored clamped shut? Micrometer-ஐ வேலை முடிந்ததும் சரியாக store செய்வது எப்படி.
+
+Mitutoyo Quick Guide to Measurement (E11003, p.10, item 10)-படி: measuring faces-ஐ சுமார் 0.1 முதல் 1 mm திறந்து store செய்யுங்கள்; clamp செய்த நிலையில் store செய்ய வேண்டாம். நேரடி வெயில் படாத, காற்றோட்டமான, ஈரப்பதம் குறைந்த, தூசி குறைந்த இடத்தில், case அல்லது container-ல் வையுங்கள் – அதைத் தரையில் வைக்க வேண்டாம். Store செய்யும் முன் dust, chips, கைரேகைகளை dry cloth-ஆல் துடையுங்கள்; நீண்ட பயன்பாட்டுக்குப் பிறகு அல்லது oil film தெரியவில்லை என்றால் anti-corrosion oil-ஐ லேசாகத் தடவுங்கள் (item 9). கூடுதல் விவரம்: Mitutoyo E12024 (p.7)-ல் spindle clamp-ஐ விடுவித்து faces-ஐ சுமார் 0.2 முதல் 2 mm பிரித்து store செய்யச் சொல்லப்பட்டுள்ளது – இரண்டு Mitutoyo document-களிலும் gap வேறுபடுகிறது, எனவே உங்கள் micrometer model-ன் manual-ஐப் பின்பற்றுங்கள்; இரண்டிலும் clamp செய்து மூடி வைப்பது இல்லை. Assumptions: Mitutoyo outside micrometer; gap மதிப்புகள் Mitutoyo document-களில் உள்ளவை, universal மதிப்பு அல்ல; reel drawing schematic, gap பெரிதாகக் காட்டப்பட்டுள்ளது. VMC operator-கள் shift முடிவில் micrometer-ஐ clamp விடுவித்து, faces-ஐத் திறந்து case-ல் வையுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #Micrometer #PrecisionMeasurement
