@@ -1,0 +1,7 @@
+M8 form tap: Ø6.8 ✗ Forming tap-க்கு (form tap) cut tap-ஐ விடப் பெரிய hole ஏன் தேவை.
+
+M8 × 1.25-க்கு Sandvik Coromant Rotating tools 2015 table: cut tap Ø6.8 mm (p.L247), forming tap Ø7.4 mm (p.L251). காரணம்: form tap chip வெட்டாது; material-ஐ அழுத்தி நகர்த்தி thread உருவாக்கும். Hole சிறியதானால் torque அதிகமாகும், tap உடையலாம். தோராயக் கணக்கு: cut tap D − P = 8 − 1.25 = 6.75 mm; form tap D − P / 2 = 8 − 1.25 / 2 = 7.375 mm. கூடுதல் விவரம்: அதே table-ல் form tap M6 × 1-க்கு Ø5.55 mm, M10 × 1.5-க்கு Ø9.3 mm. Guhring guide-படி lubrication மிக முக்கியம்; அது நிற்கக் கூடாது. Assumptions: metric coarse thread, D = thread Ø, P = pitch (mm); form tap-க்கு அழுத்தத்தில் வடிவம் மாறக்கூடிய (formable) material தேவை; சரியான hole Ø tap maker, thread tolerance, material-ஐப் பொறுத்து மாறும் – உங்கள் tap-ன் table-ஐயே பின்பற்றுங்கள்; reel drawing schematic. VMC operator-கள் drill எடுக்கும் முன் tap code-ஐப் பார்த்து form tap-ஆ, cut tap-ஆ என்று உறுதி செய்யுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #Tapping #CNCMachining
