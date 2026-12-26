@@ -1,0 +1,7 @@
+"E" on display: when to repair? Digimatic indicator display-ல் "E" தெரிந்தால் என்ன அர்த்தம் கொள்வது.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.18, Digimatic Indicators, During Use 4)-படி: spindle நகரும்போது display-ன் கடைசியில் "E" சிறிது நேரம் தோன்றுவது normal. ஆனால் spindle நின்ற நிலையிலும் "E" தொடர்ந்து தெரிந்தால் repair அவசியம். பதில் B. During Use 1: spindle-ஐ வேகமாக நகர்த்தவோ, பக்கவாட்டில் (transverse) force கொடுக்கவோ கூடாது; இல்லையெனில் operation, accuracy பாதிக்கப்படலாம். கூடுதல் விவரம்: Before Use 1, 3 – spindle-ஐ dry cloth அல்லது alcohol cloth-ஆல் lubrication இல்லாமல் சுத்தம் செய்யுங்கள்; battery SR44 (Order No.938882). Zero setting-க்கு முன் spindle-ஐ 0.2 mm தூக்குவது Reel 71-ல் உள்ளது. Assumptions: Mitutoyo Digimatic indicator; "E" எதைக் குறிக்கிறது என்று source சொல்லவில்லை, அதனால் இங்கு விளக்கம் கொடுக்கப்படவில்லை; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic. VMC operator-கள் reading எடுக்கும் முன் spindle நின்ற நிலையில் display-ஐ ஒருமுறை பாருங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #DigimaticIndicator #PrecisionMeasurement

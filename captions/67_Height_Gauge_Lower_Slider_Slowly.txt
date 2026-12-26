@@ -1,0 +1,7 @@
+Why lower it slowly? Height gauge-ல் slider-ஐ ஏன் மெதுவாக இறக்க வேண்டும்.
+
+Mitutoyo Quick Guide to Measurement (E11003, p.26)-படி: slider workpiece-ஐத் தொட்ட பிறகு அதிக downward force கொடுத்தால் height gauge base, surface plate-ல் இருந்து தூக்கும் – இதனால் measurement error வரும். சரியான setting-க்கு scriber workpiece-ஐ லேசாகத் தொடுவது உணரும் வரை slider-ஐ மெதுவாக இறக்குங்கள். Surface plate மற்றும் base reference surface-ல் dust, burr இல்லை என்று உறுதிசெய்யுங்கள். Slider-ஐ clamp செய்த பின் setting-ஐ மீண்டும் சரிபாருங்கள் (சில height gauge-ல் clamp செய்வதால் setting சிறிது மாறலாம்); parallax தவிர்க்க scale-ஐ நேர் முன்னால் இருந்து படியுங்கள். கூடுதல் விவரம்: scriber அதிகம் முன்னால் நீட்டக்கூடாது – Mitutoyo உதாரணம்: h 150 mm என்றால் error, h 100 mm-ஐ விட 1.5 மடங்கு (E11003 p.25). Assumptions: vernier / dial / digital height gauge, surface plate மேல்; base lift-க்கு எந்த error மதிப்பும் சொல்லப்படவில்லை; reel drawing schematic, base tilt பெரிதாகக் காட்டப்பட்டுள்ளது (exaggerated for visibility); உங்கள் model-ன் manual-ஐப் பின்பற்றுங்கள். VMC operator-கள் height gauge-ல் force கொடுக்காமல், லேசாகத் தொட்டு அளவுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #HeightGauge #PrecisionMeasurement

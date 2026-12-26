@@ -1,0 +1,7 @@
+25 deep: Z-25 or Z-28.6? Drill point நீளத்தைச் சேர்த்து Z depth எப்படிக் கணக்கிடுவது.
+
+பதில் B: Z-28.6. Haas Automation UK (Working out Drill Depth)-படி, drawing-ல் full diameter ஆழம் 25 mm என்றால், drill point காரணமாக அதைவிட ஆழமாக program செய்ய வேண்டும். Point நீளம் = drill Ø × factor: 118° → 0.3, 135° → 0.207, 140° → 0.182. உதாரணம் Ø12, 118°: 12 × 0.3 = 3.6 mm; 25 + 3.6 = 28.6 mm. Z-25 கொடுத்தால் full Ø 21.4 mm ஆழம் மட்டுமே கிடைக்கும். கூடுதல் விவரம்: அதே Ø12-க்கு 135° என்றால் Z-27.48, 140° என்றால் Z-27.18. Assumptions: metric (mm), Z0 = part-ன் மேல் face, tool length drill முனையில் அளந்தது, சாதாரண cone point; drawing-ல் ஆழம் full Ø வரை என்று கொடுக்கப்பட்டுள்ளது; through hole-க்கு point நீளத்துடன் கூடுதலாக breakthrough தூரமும் தேவை; blind tapped hole-க்கான drill ஆழம் Reel 46-ல் உள்ளது; reel drawing schematic. VMC operator-கள் drill மாற்றினால் point angle-ஐப் பார்த்து Z depth-ஐ மீண்டும் சரிபாருங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCDrilling #CNCProgramming

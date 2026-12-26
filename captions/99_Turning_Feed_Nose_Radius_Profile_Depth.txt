@@ -1,0 +1,7 @@
+Feed 0.2 → 0.1: finish? Turning-ல் feed-ஐப் பாதியாகக் குறைத்தால் surface profile depth (Rmax) எவ்வளவு மாறும்.
+
+Sandvik Coromant Application guide (Heat resistant super alloys, C-2920:034, p.118)-ல் உள்ள turning formula: Rmax = fn² × 125 / rε (µm). Nose radius 0.8 mm-க்கு: 0.20² × 125 / 0.8 = 6.25 µm; 0.10² × 125 / 0.8 = 1.56 µm. அதாவது feed பாதியானால், theoretical profile depth கால் பங்காகும். Nose radius-ஐ 0.4-லிருந்து 0.8 mm ஆக்கினால், அதே feed-ல் அது பாதியாகும். கூடுதல் விவரம்: Tc = lm ÷ (fn × n), அதனால் feed பாதியானால் machining time இரண்டு மடங்காகும். Assumptions: fn = feed (mm/rev), rε = insert nose radius (mm), lm = machined length (mm), n = spindle speed (rev/min); round nose, wiper insert அல்ல; Rmax என்பது Ra அல்ல; இது geometry கணக்கு மட்டும் – vibration, tool wear, built-up edge இருந்தால் உண்மையான finish மோசமாகலாம்; 0.20, 0.10 mm/rev, 0.8 mm உதாரண மதிப்புகள்; reel drawing-ல் peak height exaggerated for visibility. CNC turning operator, VMC operator இருவருக்கும் feed, finish பற்றிய interview கேள்விக்கு இது உதவும்; milling-க்கு இந்த formula-வை அப்படியே பயன்படுத்த வேண்டாம்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #CNCTurning #SurfaceFinish

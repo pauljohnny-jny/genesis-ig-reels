@@ -1,0 +1,7 @@
+Anvil first into the bore? Bore gauge-ஐ bore அல்லது setting ring-க்குள் சரியாக நுழைப்பது எப்படி.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.6, Bore Gages, During Use 1)-படி: அளக்க வேண்டிய hole அல்லது setting ring-க்குள் bore gauge-ஐ நுழைக்கும்போது, handle-ஐச் சாய்த்து guide முதலில் உள்ளே செல்லும்படி செய்யுங்கள்; அதன் பிறகு anvil. Anvil பக்கத்தை முதலில் நுழைப்பது இந்த வரிசை அல்ல. கூடுதல் விவரம்: அதே பக்கம், Before Use – contact point, anvil-ஐ dry cloth-ஆல் துடையுங்கள்; clamp screw-ஐ நன்றாக இறுக்கி gauge நகராமல் lock செய்யுங்கள் (இன்னும் நகர்ந்தால் gauge stem, clamp screw-ஐச் சுத்தம் செய்யுங்கள்); அளக்கும் முன் zero point அமையுங்கள். Assumptions: Mitutoyo bore gauge (guide + contact point ஒரு பக்கம், anvil மறு பக்கம்); வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic, சாய்வு கோணம் பெரிதாகக் காட்டப்பட்டுள்ளது (exaggerated for visibility). VMC operator-கள் bore gauge-ஐ ring-லும் part-லும் இதே வரிசையில் நுழையுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #BoreGauge #PrecisionMeasurement
