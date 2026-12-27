@@ -1,0 +1,7 @@
+Ø10 ball, 0.5 deep: Ø10? ✗ Ball nose end mill-க்கு rpm கணக்கிட எந்த diameter-ஐப் பயன்படுத்த வேண்டும்.
+
+Sandvik Coromant (Milling formulas and definitions)-படி, ball nose-ன் உண்மையான cutting speed-ஐக் கணக்கிட, அந்த ap-ல் வெட்டும் diameter (Dcap) தேவை: Dcap = √(D² − (D − 2 × ap)²). உதாரணம்: D = 10 mm, ap = 0.5 mm → √(10² − 9²) = 4.36 mm. vc = 100 m/min என்றால், n = vc × 1000 / (π × Ø): Ø10 வைத்தால் 3183 rev/min, Ø4.36 வைத்தால் சுமார் 7300 rev/min. 3183-ல் உண்மையான vc சுமார் 44 m/min மட்டுமே. கூடுதல் விவரம்: rpm மாறினால் vf = n × fz × பற்களின் எண்ணிக்கை என்று feed-ஐயும் மீண்டும் கணக்கிடுங்கள். Assumptions: metric (mm); tool axis செங்குத்து, தட்டையான surface, tool சாய்வு இல்லை; vc 100 m/min உதாரண மதிப்பு, உங்கள் tool maker-ன் vc-ஐயே பயன்படுத்துங்கள்; machine, holder, tool-ன் max rpm-ஐ மீற வேண்டாம்; ball முனையின் மையத்தில் vc எப்போதும் zero. Milling-ல் cutter சுழலும், cutter-க்கும் workpiece-க்கும் இடையே relative feed. VMC operator-கள் finishing program-ல் ap மாறினால் Dcap-ஐ மீண்டும் சரிபாருங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCMilling #BallNose
