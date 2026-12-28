@@ -1,0 +1,7 @@
+Steel bar, 120 mm out: chatter. Boring bar-ஐ எவ்வளவு நீளம் வெளியே விடலாம் (overhang).
+
+Sandvik Coromant (Silent Tools for turning, Turning tool set-up)-படி internal turning-ல் அதிகபட்ச overhang: solid steel bar 4 × D, solid carbide bar 6 × D. உதாரணம்: Ø20 mm bar → steel 4 × 20 = 80 mm, carbide 6 × 20 = 120 mm. 100 mm overhang வேண்டுமென்றால் 100 / 20 = 5 × D; steel bar-ன் வரம்பைத் தாண்டும், அதனால் carbide bar. கூடுதல் விவரம்: அதே maker-படி clamping length 4 × D (Ø20-க்கு 80 mm); overhang-ஐ முடிந்தவரை குறைத்து, bore-க்குள் போகும் மிகப் பெரிய bar-ஐத் தேர்வு செய்யுங்கள், ஆனால் chip வெளியேற இடம் வேண்டும். Assumptions: metric (mm); D = bar shank diameter (DMM); overhang = holder-க்கு வெளியே உள்ள நீளம்; இவை turning-க்கான மதிப்புகள், grooving மற்றும் threading-க்கு steel bar 3 × D; damped bar-க்கு வேறு வரம்பு, அதன் maker data-வைப் பாருங்கள். வரம்புக்குள் இருந்தாலும் cutting data, insert, clamping காரணமாக chatter வரலாம்; reel-ல் vibration exaggerated for visibility. Turning-ல் workpiece சுழலும், tool feed ஆகும். CNC turning operator, VMC operator இருவருக்கும் interview-ல் உதவும் கணக்கு இது.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #CNCTurning #BoringBar
