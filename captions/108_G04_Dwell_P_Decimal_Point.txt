@@ -1,0 +1,7 @@
+G04 P2: 2 seconds? ✗ Dwell program-ல் P-க்குப் பிறகு வரும் decimal point ஏன் முக்கியம்.
+
+Haas mill example (Haas G04 பக்கம்): P-யில் decimal point இருந்தால் seconds, இல்லாவிட்டால் milliseconds. Haas-ன் உதாரணம்: G04 P10. = 10 seconds, G04 P10 = 10 milliseconds. அதே விதிப்படி G04 P2 = 2 ms = 0.002 s; G04 P2. = 2 s; G04 P2000 = 2 s. கூடுதல் விவரம், spot face உதாரணம்: n = 600 rev/min → ஒரு சுற்றுக்கு 60 / 600 = 0.1 s; 2 சுற்று dwell = 2 × 0.1 = 0.2 s → G04 P0.2 அல்லது G04 P200. அங்கே G04 P2 கொடுத்தால் 0.002 / 0.1 = 0.02 சுற்று மட்டுமே. Assumptions: 600 rev/min, 2 சுற்று உதாரண மதிப்புகள்; dwell நேரத்துக்கு tool maker பரிந்துரையைப் பாருங்கள், தேவைக்கு மேல் dwell கொடுத்தால் tool உரசலாம்; மற்ற control-களில் G04 format மாறலாம், உங்கள் machine manual-ஐப் பாருங்கள். G04 நேரத்தில் axes நிற்கும், spindle சுழன்றுகொண்டே இருக்கும். Milling-ல் cutter சுழலும், cutter-க்கும் workpiece-க்கும் இடையே relative feed. VMC operator-கள் program check செய்யும்போது G04 வரியில் decimal point இருக்கிறதா என்று பாருங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCMilling #CNCProgramming

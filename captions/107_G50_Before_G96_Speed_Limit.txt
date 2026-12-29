@@ -1,0 +1,7 @@
+Why G50 S3000 before G96? CNC lathe-ல் constant surface speed-க்கு முன் spindle speed limit ஏன் வேண்டும்.
+
+Haas lathe example (Haas G50, G96, G97 பக்கங்கள்): G96, tool முனையில் cutting speed (vc)-ஐ ஒரே அளவில் வைக்கும்; அதனால் வெட்டும் diameter குறையும்போது rpm கூடும். n = 1000 × vc / (π × D). vc = 200 m/min என்றால்: Ø100 mm → 637, Ø50 mm → 1273, Ø20 mm → 3183, Ø10 mm → 6366 rev/min. G50 S3000 கொடுத்தால் spindle 3000 rev/min-ஐத் தாண்டாது; இந்த உதாரணத்தில் Ø21.2 mm-ல் வரம்பு வரும், அதற்குக் கீழே rpm 3000-லேயே இருக்கும், vc குறையும். கூடுதல் விவரம்: G97, G96-ஐ நிறுத்தும்; அதன் பிறகு S என்பது நிலையான rpm. Haas workbook-படி, chuck-ன் அனுமதிக்கப்பட்ட அதிகபட்ச speed-ஐ மீறக் கூடாது; அதிக rpm-ல் centrifugal force காரணமாக chuck பிடி குறையலாம். Assumptions: metric, G96-ல் S = m/min; D = வெட்டும் இடத்தின் diameter (mm); 200 m/min, 3000 rev/min உதாரண மதிப்புகள்; உங்கள் G50 எண் chuck, workpiece, machine இவற்றில் எதன் வரம்பு குறைவோ அதற்குள் இருக்க வேண்டும்; reel-ல் உள்ளது முழு program அல்ல; மற்ற control-களில் code மாறலாம், manual பாருங்கள். Turning-ல் workpiece சுழலும், tool feed ஆகும். CNC turning operator, VMC operator இருவருக்கும் interview-ல் உதவும் கேள்வி இது.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #CNCTurning #CNCProgramming
