@@ -1,0 +1,7 @@
+Nose 0.8: ap 0.4 or 0.6? Turning insert-ன் nose radius-க்கு ஏற்ற குறைந்தபட்ச depth of cut எவ்வளவு.
+
+பதில் B: 0.6 mm. Sandvik Coromant turning guide (C-1020:18)-படி: vibration, மோசமான chip இரண்டையும் தவிர்க்க ap, nose radius (rε)-ன் 2/3-க்குக் குறையக் கூடாது. ap ≥ 2/3 × rε: rε 0.4 mm → 0.27 mm, rε 0.8 mm → 0.53 mm, rε 1.2 mm → 0.80 mm. உதாரணம்: finishing-க்கு Ø-ல் 0.8 mm மீதம் இருந்தால் ap = 0.8 / 2 = 0.4 mm; rε 0.8 insert-க்கு இது போதாது, rε 0.4 insert-க்குப் போதும். கூடுதல் விவரம்: 2/3 என்பது குறைந்தபட்சம்; Sandvik-ன் insert தேர்வுப் பக்கம் nose radius, ap-க்குச் சமமாக அல்லது குறைவாக இருக்கட்டும் என்கிறது. சிறிய rε-க்கு மாறினால் அதே feed-ல் finish மோசமாகலாம் (Reel 99), அதனால் feed-ஐயும் சரிபாருங்கள். Assumptions: metric (mm), ap = ஒரு பக்க depth of cut; round nose insert; 0.4, 0.6, 0.8 mm உதாரண மதிப்புகள்; உங்கள் insert, chip breaker-க்கு maker கொடுத்த ap வரம்பையே பின்பற்றுங்கள்; reel drawing schematic. Turning-ல் workpiece சுழலும், tool feed ஆகும். CNC turning operator, VMC operator இருவருக்கும் interview-ல் உதவும் கேள்வி இது.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCTurning #TurningInsert
