@@ -12,6 +12,7 @@ def chip(x, y, w, lab, t, col="#fff", stroke=LINE):
 
 # Both reels: scenes overlap by 0.2 s and crossfade (reviewer note of 28 Dec 2026).
 # =====================================================================================================
+# SUPERSEDED by rev 2 in batchAW.py (reviewer correction of 30 Dec 2026); do not render or publish this version.
 # REEL 109: The Z in a G28 line is an intermediate point: in G90, G28 Z0 first goes to work Z0, then home (Haas mill example).
 # Target 28.2 s. CTA: SAVE. Hook format: (1) cold-open demo. Options considered:
 #   "G90 G28 Z0: tool dives" (cold-open; chosen: a code, the tool drops to the part from frame 1, the fix at 2.4 s)

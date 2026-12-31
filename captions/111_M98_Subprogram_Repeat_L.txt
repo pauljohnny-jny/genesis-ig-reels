@@ -1,0 +1,7 @@
+M98 P100 L4: how many runs? Subprogram call-ல் L எண் என்ன சொல்கிறது.
+
+பதில்: மொத்தம் 4 முறை, 1 + 4 = 5 அல்ல. Haas mill example (Haas M98 பக்கம்): P = subprogram எண் (P100 → O00100), L = அந்த subprogram எத்தனை முறை ஓட வேண்டும் (1 முதல் 99). Subprogram M99-ல் முடிய வேண்டும்; நான்காவது M99-க்குப் பிறகு main program-ன் அடுத்த வரி ஓடும். உதாரணம்: subprogram-ல் G91 G00 X20. கொடுத்து, உடனே G90-க்குத் திரும்பி, ஒரு hole drill செய்தால், X0-ல் தொடங்கி 4 run → X20, X40, X60, X80; மொத்த நகர்வு 4 × 20 = 80 mm. அங்கே G90 X20. என்று கொடுத்தால் 4 run-உம் அதே X20-ல் நடக்கும். கூடுதல் விவரம்: M98 தனி program-ஐ அழைக்கும்; M97 அதே program-க்குள் உள்ள N வரியை அழைக்கும். Assumptions: metric (mm); 20 mm, 4 holes உதாரண மதிப்புகள்; ஒவ்வொரு X நகர்வுக்கும் முன் Z பாதுகாப்பான உயரத்தில் இருக்க வேண்டும்; work offset, tool length offset, spindle main program-ல் ஏற்கெனவே active; reel-ல் உள்ளது முழு program அல்ல, drawing schematic; மற்ற control-களில் M98 format மாறலாம், உங்கள் machine manual-ஐப் பாருங்கள். VMC operator-கள் prove-out செய்யும்போது முதலில் L1 கொடுத்து ஒரு run-ஐ single block-ல் பாருங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #CNCProgramming #CNCMilling

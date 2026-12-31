@@ -1,0 +1,7 @@
+6 equal thread passes? ✗ Thread turning-ல் ஒவ்வொரு pass-ன் ஆழமும் ஏன் குறைய வேண்டும்.
+
+Sandvik Coromant (How to choose infeed method in thread turning, Threading formulas and definitions)-படி: pass-க்கு pass ஆழத்தைக் குறைப்பதே எல்லா thread turning-க்கும் முதல் தேர்வு; முதல் pass மிக ஆழம், chip area சீராக இருக்கும். உதாரணம், pitch 1.5 mm, மொத்த ஆழம் 0.94 mm, 6 pass: 0.23, 0.19, 0.17, 0.14, 0.11, 0.10 mm. சம ஆழம் என்றால் 0.94 / 6 = 0.157 mm; thread V வடிவம், ஆழமாகும்போது insert வெட்டும் நீளம் கூடும், அதனால் கடைசி pass மட்டும் சுமார் 31% metal வெட்டும்; குறையும் ஆழத்தில் சுமார் 20%. கூடுதல் விவரம்: pass n வரை மொத்த ஆழம் = ap / √(nap − 1) × √Y; Y = 0.3 (pass 1), 1 (pass 2), பிறகு n − 1. சம ஆழ முறையும் உண்டு, ஆனால் productivity குறைவு, 1.5 mm-க்கு மேற்பட்ட pitch-க்கு அதைப் பயன்படுத்த வேண்டாம் என்கிறது Sandvik. Assumptions: metric (mm), ap = மொத்த radial ஆழம், nap = pass எண்ணிக்கை; % மதிப்புகள் எளிய 60° V model கணக்கு (area ∝ ஆழம்²), nose radius சேர்க்கப்படவில்லை; இவை தொடக்க மதிப்புகள், உங்கள் insert maker table-ஐயே பின்பற்றுங்கள். Turning-ல் workpiece சுழலும், tool feed ஆகும். CNC turning operator, VMC operator இருவருக்கும் interview-ல் உதவும் கேள்வி இது.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCTurning #ThreadTurning
