@@ -1,0 +1,7 @@
+Fast flank wear: cut ap? ✗ Turning-ல் flank wear வேகமாக வந்தால் முதலில் எதைப் பார்க்க வேண்டும்.
+
+Sandvik Coromant (How to improve tool life in turning, Turning Handbook C-1020:18)-படி: tool life மீது cutting speed (vc)-ன் தாக்கம் அதிகம், feed (fn)-ன் தாக்கம் vc-ஐ விடக் குறைவு, depth of cut (ap)-ன் தாக்கம் சிறியது. அதனால் முதலில் ap, பிறகு fn, கடைசியாக vc-ஐ சரிசெய்வது வழக்கம். உதாரணம், Q = vc × ap × fn (cm³/min): 200 × 3 × 0.3 = 180. ap-ஐ 1.5 mm ஆகக் குறைத்தால் 200 × 1.5 × 0.3 = 90 (50% குறைவு); vc-ஐ 160 m/min ஆகக் குறைத்தால் 160 × 3 × 0.3 = 144 (20% குறைவு). கூடுதல் விவரம்: vc மிகக் குறைந்தால் built-up edge வரலாம்; flank wear-க்கு coolant, insert grade-ஐயும் சரிபாருங்கள். Chipping, breakage-க்குக் காரணம் வேறாக இருக்கலாம்; முதலில் wear வகையைப் பாருங்கள். Assumptions: metric; vc m/min, ap mm (ஒரு பக்கம்), fn mm/rev; இவை உதாரண மதிப்புகள், பரிந்துரை அல்ல, tool life test முடிவும் அல்ல; insert maker கொடுத்த vc, fn, ap வரம்புக்குள் இருங்கள். Turning-ல் workpiece சுழலும், tool feed ஆகும். CNC turning operator, VMC operator இருவருக்கும் interview-ல் உதவும் கேள்வி இது.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCTurning #ToolLife
