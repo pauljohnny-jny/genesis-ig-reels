@@ -1,0 +1,7 @@
+M00 vs M01: difference? Program stop code இரண்டில் எது எப்போதும் நிற்கும்.
+
+பதில்: M00 எப்போதும் நிற்கும்; M01, OPTIONAL STOP ON ஆக இருந்தால் மட்டும் நிற்கும். Haas mill example (Haas M00, M01 பக்கங்கள்): நிற்கும்போது இரண்டும் axes, spindle-ஐ நிறுத்தி coolant-ஐ OFF செய்யும்; CYCLE START அழுத்தினால் அடுத்த block-லிருந்து program தொடரும். M01-ஐ ON, OFF செய்வது [OPTION STOP] key. கூடுதல் விவரம்: நின்ற பிறகு, அடுத்த cut-க்கு முன் program-ல் S, M03, M08 மீண்டும் கொடுங்கள் (Haas Mill Programming Workbook). எப்போது எது: clamp மாற்றுவது போன்ற கட்டாய வேலைக்கு M00; முதல் part-ல் size check போன்ற தேவைப்பட்டால் மட்டும் செய்யும் வேலைக்கு M01. Assumptions: S3000 உதாரண மதிப்பு; stop-க்கு முன் Z, part-க்கு மேல் பாதுகாப்பான உயரத்தில் இருக்க வேண்டும்; reel-ல் உள்ளது முழு program அல்ல; மற்ற control-களில் மாறலாம், உங்கள் machine manual-ஐப் பாருங்கள். Program stop என்பது lockout அல்ல; door, maintenance வேலைக்கு shop safety procedure-ஐயே பின்பற்றுங்கள். VMC operator-கள் M01-ஐ நம்பும் முன் OPTIONAL STOP ON என்று screen-ல் பாருங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #CNCProgramming #CNCMilling
