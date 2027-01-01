@@ -1,0 +1,7 @@
+Outside → in: what forms? Small-hole bore gauge-ஐ அறைக்கு வெளியே இருந்து உள்ளே (அல்லது உள்ளே இருந்து வெளியே) கொண்டு செல்லும்போது என்ன கவனிக்க வேண்டும்.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.7, Bore Gages (Small Holes), Before Use 2)-படி: அறைக்கு வெளியே இருந்து உள்ளே அல்லது உள்ளே இருந்து வெளியே கொண்டு செல்லும்போது ஏற்படுவது போன்ற பெரிய temperature மாற்றங்களைத் தவிர்க்கவும். இல்லையெனில் condensation உருவாகி contact point மற்றும்/அல்லது measuring pin-ஐ corrode செய்யலாம்; இதனால் instrument malfunction ஆகலாம். Before Use 1: contact point-ஐ dry cloth-ஆல் துடையுங்கள். கூடுதல் விவரம்: After Use 3 – அதிக வெப்பம், ஈரப்பதம், dust, oil mist இல்லாத அறையில் store செய்யுங்கள். Assumptions: Mitutoyo small-hole bore gauge; source எந்த temperature மதிப்பையும் கொடுக்கவில்லை, அதனால் இங்கு எண் எதுவும் சொல்லப்படவில்லை; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic, நீர்த்துளிகள் பெரிதாகக் காட்டப்பட்டுள்ளன (exaggerated for visibility). VMC operator-கள் bore gauge-ஐ பெரிய temperature மாற்றம் இல்லாமல் வைத்து, contact point-ஐ சுத்தமாகவும் உலர்வாகவும் வையுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #BoreGauge #PrecisionMeasurement

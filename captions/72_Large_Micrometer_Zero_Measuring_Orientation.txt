@@ -1,0 +1,7 @@
+Big mic: zero which way? பெரிய outside micrometer-ன் zero point-ஐ எந்த நிலையில் அமைப்பது.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.3, Outside Micrometers, Before Use 4)-படி: பெரிய micrometer-ன் zero point-ஐ reset செய்யும்போது, உண்மையில் அளக்கப் போகும் அதே நிலையில் (actual measurement orientation) adjust செய்யுங்கள் – frame deflection காரணமான measurement uncertainty குறையும். உதாரணம்: part-ஐ upright நிலையில் அளக்கப் போகிறீர்கள் என்றால் zero-வையும் upright நிலையில் அமையுங்கள்; bench-ல் flat-ஆக zero செய்து upright-ஆக அளப்பது பொருந்தாது. கூடுதல் விவரம்: நீண்ட நேரம் பயன்படுத்தினால் thermal expansion காரணமாக zero-வை இடையிடையே சரிபார்த்து, தேவையெனில் adjust செய்யுங்கள் (During Use 4). Faces-ஐ மூடி 1.5–2 turns zero check செய்வது 0–25 mm micrometer-க்கு மட்டும் (Reel 65); பெரிய range-க்கு setting standard (Reel 55). Assumptions: Mitutoyo outside micrometer; source "large" என்பதற்கு அளவு கொடுக்கவில்லை – 275–300 mm உதாரணம் மட்டும்; deflection மதிப்பு எதுவும் சொல்லப்படவில்லை; reel drawing schematic, frame வளைவு பெரிதாகக் காட்டப்பட்டுள்ளது (exaggerated for visibility). VMC operator-கள் பெரிய micrometer-ஐ அளக்கும் அதே நிலையில் zero செய்த பிறகே reading எடுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #Micrometer #PrecisionMeasurement

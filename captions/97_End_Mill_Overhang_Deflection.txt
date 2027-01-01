@@ -1,0 +1,7 @@
+10 mm less: half the bend. End mill overhang-ஐ 50 mm-லிருந்து 40 mm ஆகக் குறைத்தால் tool எவ்வளவு குறைவாக வளையும் (deflection).
+
+Sandvik Coromant Application guide (Heat resistant super alloys, C-2920:034, p.89)-படி: overhang-ஐ 20% குறைத்தால் tool deflection 50% குறையும்; Dc-ஐ 20% அதிகரித்தால் (10 → 12 mm) அதுவும் 50% குறையும். காரணம்: bend ~ L³ / D⁴. கணக்கு: (40 / 50)³ = 0.51, அதாவது சுமார் பாதி; (10 / 12)⁴ = 0.48, அதுவும் சுமார் பாதி. கூடுதல் விவரம்: radial cut (ae)-ஐக் குறைவாக வைத்தால் அதிக deflection-ஐத் தவிர்க்கலாம். Holder, part அல்லது clamp மீது மோதாத அளவுக்குப் போதுமான overhang வைத்திருங்கள்; shank-ஐ holder பிடிக்கும் நீளத்தைக் குறைக்க வேண்டாம். Assumptions: L = holder-க்கு வெளியே உள்ள நீளம், D = tool Ø; அதே force, அதே tool material, holder வளையாது, tool ஒரு solid bar போலக் கணக்கிடப்பட்டது; flute உள்ள உண்மையான tool-ல் மதிப்பு மாறும்; 50, 40 mm உதாரண மதிப்புகள்; reel drawing schematic, bending exaggerated for visibility. VMC operator-கள் finishing-க்கு முன் tool overhang-ஐ அளந்து பாருங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #EndMill #CNCMilling

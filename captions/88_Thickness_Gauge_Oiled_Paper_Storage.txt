@@ -1,0 +1,7 @@
+Point resting on anvil ✗ Thickness gauge-ஐ store செய்யும் முன் contact point, anvil இடையில் என்ன வைக்க வேண்டும்.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.21, Thickness Gages, After Use 3)-படி: flat contact point anvil-உடன் wring ஆகி ஒட்டிக்கொள்ளாமல் இருக்க, store செய்யும் முன் அவற்றுக்கு இடையில் ஒரு துண்டு oiled paper வையுங்கள். After Use 2: spindle-க்கு oil போடக்கூடாது. கூடுதல் விவரம்: After Use 1, 4 – indicator-ல் damage இருந்தால் repair அல்லது replace செய்யுங்கள்; instrument-ஐச் சுத்தம் செய்து, அதிக வெப்பம், ஈரம், dust, oil mist இல்லாத அறையில் வையுங்கள். Micrometer storage Reel 68-ல் உள்ளது. Assumptions: flat contact point உள்ள Mitutoyo thickness gauge; paper அளவையோ oil வகையையோ source சொல்லவில்லை, அதனால் இங்கு குறிப்பிடப்படவில்லை; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic. VMC operator-கள் வேலை முடிந்ததும் thickness gauge-ஐ இப்படி store செய்யுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #ThicknessGauge #PrecisionMeasurement

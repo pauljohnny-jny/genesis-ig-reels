@@ -1,0 +1,7 @@
+Dirt inside: just wipe it? Small-hole bore gauge-ன் measuring section-க்குள் dirt இருப்பதாகச் சந்தேகம் வந்தால் என்ன செய்வது.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.7, Bore Gages (Small Holes), After Use 2)-படி: measuring section-க்குள் contamination இருப்பதாகச் சந்தேகம் இருந்தால், special spanner-ஆல் contact point-ஐக் கழற்றி, alcohol solution-ல் முக்கி (dipping) சுத்தம் செய்யுங்கள். பிறகு முழுமையாக உலர்த்தி, contact point-ல் micrometer oil (Order No.207000) மெல்லிய அடுக்காகப் பூசுங்கள். வெளியே மட்டும் துடைப்பது இந்த procedure அல்ல. During Use 1, 3: contact point மாற்றும்போது special spanner-ஐயே பயன்படுத்துங்கள்; Photo 1-ல் உள்ளபடி screw end-ஐப் பிடித்துக்கொள்ளுங்கள். கூடுதல் விவரம்: During Use 2 – அளக்கத் தொடங்கும் முன் ring gauge அல்லது master part-ல் initial setting செய்யுங்கள். Assumptions: Mitutoyo small-hole bore gauge; alcohol solution-ன் வகை, ஊறவைக்கும் நேரம், oil அளவு ("thin layer" தவிர) source சொல்லவில்லை, அதனால் இங்கு மதிப்பு எதுவும் சொல்லப்படவில்லை; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic, dirt துகள்கள் பெரிதாகக் காட்டப்பட்டுள்ளன (exaggerated for visibility). VMC operator-கள் gauge reading சந்தேகமாக இருந்தால் supervisor அல்லது QC-யிடம் சொல்லி, maker procedure-படி சுத்தம் செய்யுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #BoreGauge #PrecisionMeasurement

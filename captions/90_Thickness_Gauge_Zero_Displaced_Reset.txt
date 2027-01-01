@@ -1,0 +1,7 @@
+Anvil reads 0.012, not zero: Thickness gauge-ல் அளக்கும்போது zero point மாறிவிட்டால் என்ன செய்வது.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.21, Thickness Gages, During Use 3)-படி: அளக்கும்போது zero point மாறிவிட்டால் (displaced), contact point, anvil இரண்டையும் சுத்தம் செய்து zero point-ஐ மீண்டும் அமையுங்கள் (reset). அப்படியே தொடர்ந்து அளப்பது இந்த procedure அல்ல. Before Use 1: spindle, contact point, anvil-ஐ dry cloth அல்லது alcohol cloth-ஆல் சுத்தம் செய்யுங்கள். கூடுதல் விவரம்: During Use 6 – instrument-ஐ நீண்ட நேரம் பயன்படுத்தினால், frame-ல் temperature மாற்றத்தின் விளைவைச் சரிசெய்ய zero point-ஐ regular-ஆக reset செய்யுங்கள். During Use 5 – flat contact point-ஐ நீங்களே மாற்ற முயற்சிக்காதீர்கள்; தேவைப்பட்டால் Mitutoyo-வைத் தொடர்புகொள்ளுங்கள். Storage (oiled paper) Reel 88-ல் உள்ளது. Assumptions: flat contact point உள்ள Mitutoyo thickness gauge; 0.012 ஒரு உதாரண reading மட்டும்; "regular-ஆக" என்பதற்கான இடைவெளியையோ temperature மதிப்பையோ source சொல்லவில்லை, அதனால் இங்கு எண் எதுவும் சொல்லப்படவில்லை; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic, dirt பெரிதாகக் காட்டப்பட்டுள்ளது (exaggerated for visibility). VMC operator-கள் reading சந்தேகமாக இருந்தால் முதலில் point, anvil-ஐச் சுத்தம் செய்து zero-ஐச் சரிபாருங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #ThicknessGauge #PrecisionMeasurement

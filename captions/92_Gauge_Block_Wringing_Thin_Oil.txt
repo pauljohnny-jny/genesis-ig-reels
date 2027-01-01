@@ -1,0 +1,7 @@
+Wring them bone dry? ✗ Gauge block-களை wring செய்யும் முன் measuring faces-ல் என்ன செய்ய வேண்டும்.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.22, Rectangular Gauge Blocks, During Use 2)-படி: இரண்டு gauge block-களை wring செய்ய, measuring surfaces-ல் மெல்லிய grease அல்லது oil தடவி, அதிகப்படியானதைத் துடைத்து, மிக மெல்லிய layer மட்டும் ஒட்டியிருக்கும்படி விடுங்கள். Oil அல்லது grease போதவில்லை என்றால் wringing சரியாக நடக்காமல் போகலாம்; காலப்போக்கில் block தேய்மானமும் வேகமாகும். கூடுதல் விவரம்: Before Use 2 – பயன்படுத்தும் எல்லா block-களின் measuring faces-ஐயும் சுத்தம் செய்யுங்கள் (cleaning paper Order No.600006). During Use 1 – block-கள் ஒன்றோடொன்று மோதாமலும் கீழே விழாமலும் கையாளுங்கள்; burr accuracy-ஐப் பாதிக்கும் (burr check Reel 87-ல், stack தேர்வு Reel 57-ல் உள்ளது). Assumptions: Mitutoyo rectangular gauge blocks; film தடிமனையோ oil வகையையோ source சொல்லவில்லை, அதனால் இங்கு எண் எதுவும் சொல்லப்படவில்லை; வேறு maker என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic, oil film பெரிதாகக் காட்டப்பட்டுள்ளது (exaggerated for visibility). VMC operator-கள் gauge block stack செய்யும் முன் faces-ஐச் சுத்தம் செய்து, மெல்லிய oil film-உடன் wring செய்யுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #GaugeBlocks #PrecisionMeasurement

@@ -1,0 +1,7 @@
+Dusty faces: A or B? Micrometer-ன் measuring faces-ஐ அளக்கும் முன் எப்படிச் சுத்தம் செய்வது.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.2–3, Outside Micrometers, Before Use)-படி: anvil, spindle இடையில் ஒரு lint-free paper-ஐ வைத்து, அதன் தடிமனை அளப்பது போல clamp செய்து, மெதுவாக வெளியே இழுங்கள். Measuring faces-ல் ஒட்டியிருக்கும் dust, dirt நீங்கும். பதில் B; ஊதுவது (A) இந்த step அல்ல. கூடுதல் விவரம்: Before Use 1 – thimble முழு range-லும் jamming இல்லாமல் சீராக நகர்கிறதா என்று பாருங்கள். சுத்தம் செய்த பிறகே zero check: faces-ஐ மெதுவாகத் தொடச் செய்யும் check 0–25 mm range micrometer-க்கு மட்டும் (ratchet முறை Reel 65-ல்; 25–50 mm setting standard Reel 55-ல் உள்ளது). Mitutoyo-ன் measuring face cleaning paper: Order No.04AZB581 (p.1). Assumptions: Mitutoyo outside micrometer; ஊதுவதைப் பற்றி source எதுவும் சொல்லவில்லை; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic, paper தடிமன் பெரிதாகக் காட்டப்பட்டுள்ளது (exaggerated for visibility). VMC operator-கள் micrometer எடுத்ததும் முதலில் faces-ஐ paper-ஆல் சுத்தம் செய்யுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #Micrometer #PrecisionMeasurement

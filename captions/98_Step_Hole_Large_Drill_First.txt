@@ -1,0 +1,7 @@
+Step hole: Ø14 or Ø8 first? இரண்டு solid carbide drill கொண்டு stepped hole போடும்போது எந்த drill முதலில்.
+
+பதில் B: முதலில் பெரிய Ø14, பிறகு சிறிய Ø8. Sandvik Coromant Technical Guide – Drilling (p.E29)-படி: drill point சரியாக மையம் பெறவும், cutting edge chip ஆகாமல் இருக்கவும் எப்போதும் பெரிய diameter-ஐ முதலில் drill செய்யுங்கள். சிறிய drill-ன் point angle, பெரிய drill-ன் point angle-க்குச் சமமாக அல்லது குறைவாக இருக்க வேண்டும் (உதாரணம்: 140° / 140°); அப்போதுதான் point முதலில் தொடும். கூடுதல் விவரம்: அதே guide-ன் p.E23-படி, ஏற்கனவே உள்ள hole-ஐ solid carbide drill கொண்டு பெரிதாக்க முடியாது, ஏனெனில் chip breaking நடக்காது. Assumptions: solid carbide drill (guide-ல் CoroDrill Delta-C); Ø14, Ø8, 140° உதாரண மதிப்புகள்; பெரிய drill விடுவது cone வடிவ step, flat seat அல்ல – drawing-ல் flat seat இருந்தால் அதற்கான counterbore tool அல்லது end mill தேவை; வேறு drill வகைக்கு அதன் maker guide-ஐப் பின்பற்றுங்கள்; reel drawing schematic. VMC operator-கள் program-ல் drill வரிசையையும் point angle-ஐயும் சரிபாருங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCDrilling #CNCMachining

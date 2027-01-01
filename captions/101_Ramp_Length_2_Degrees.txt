@@ -1,0 +1,7 @@
+5 mm deep needs 143 mm: 2° linear ramp-ல் cutter எவ்வளவு தூரம் போக வேண்டும்.
+
+KORLOY 2022 catalogue (p.E266), Kyocera milling catalogue (p.M156)-படி ramp நீளம்: L = ap / tan α. உதாரணம்: ap = 5 mm, α = 2° → 5 / 0.0349 = 143 mm. அதே 5 mm, 5°-ல் 57 mm. Cutter centre 60 mm மட்டுமே நகர முடிந்தால், 2°-ல் ஒரு pass-க்கு 60 × 0.0349 = 2.1 mm ஆழம்தான். Feed: இரண்டு maker-களும் ramping-ல் recommended feed-ன் 70% அல்லது அதற்குக் குறைவாகச் சொல்கிறார்கள். கூடுதல் விவரம்: cutter Ø பெரிதானால் max ramp angle குறையும் (Kyocera MFH-10: Ø25 5°, Ø50 2.5°); pocket சிறியதானால் helical ramp, அதன் pitch tool-ன் max ap-ஐ விடக் குறைவாக இருக்க வேண்டும். Assumptions: ap = ஆழம் (mm), α = ramp angle, L = cutter centre நகரும் கிடைமட்ட தூரம் (mm); 2°, 5 mm, 60 mm உதாரண மதிப்புகள்; ramp செய்யக்கூடிய cutter, ஆழம் tool-ன் max ap-க்குள்; angle, feed-க்கு உங்கள் tool maker table-ஐயே பின்பற்றுங்கள்; reel drawing-ல் ஆழமும் angle-ம் exaggerated for visibility. VMC operator-கள் program check செய்யும்போது ramp நீளம் pocket-க்குள் அடங்குகிறதா என்று பாருங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #CNCMilling #CNCProgramming

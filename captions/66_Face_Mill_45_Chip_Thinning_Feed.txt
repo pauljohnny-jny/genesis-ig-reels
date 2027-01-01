@@ -1,0 +1,7 @@
+45° cutter: fz 0.10? Face milling-ல் entering angle-க்கு ஏற்ப feed per tooth (fz) மாற்றுவது எப்படி.
+
+Sandvik Coromant-படி: 90° cutter-ல் fz = hex (maximum chip thickness). Entering angle (KAPR) குறைந்தால், அதே fz-க்கு chip மெலியும் (chip thinning); அதே hex வேண்டுமெனில் fz-ஐக் கூட்டுங்கள். Sandvik உதாரணம்: hex 0.1 mm, KAPR 45° → fz = 1.4 × 0.1 = 0.14 mm/tooth. 90° cutter-ன் fz 0.10-ஐ 45° cutter-ல் அப்படியே கொடுத்தால் hex ≈ 0.10 ÷ 1.4 ≈ 0.07 mm தான். Sandvik factor (hex 0.10-க்கு fz): 90° × 1.0 → 0.10; 75° × 1.0 → 0.10; 65° × 1.1 → 0.11; 45° × 1.4 → 0.14; 10° × 5.8 → 0.58. கூடுதல் விவரம்: hex மிகக் குறைவு (மெல்லிய chip) என்பது poor performance-க்கு மிகப் பொதுவான காரணம் – productivity குறையும், tool life பாதிக்கலாம்; hex மிக அதிகம் cutting edge-ஐ overload செய்து உடைக்கலாம். Assumptions: straight-edge insert face mill; round insert மற்றும் சிறிய radial engagement (ae) தரும் கூடுதல் chip thinning இங்கு சேர்க்கப்படவில்லை; 0.10 / 0.14 உதாரண மதிப்புகள் – tool maker-ன் hex மற்றும் cutting data-வே final; reel drawing schematic. VMC operator-கள் setup sheet-ல் cutter-ன் entering angle-ஐப் பார்த்து fz-ஐச் சரிபாருங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #FaceMilling #CNCMachining

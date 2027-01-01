@@ -141,6 +141,10 @@ R60 = dict(id="60", slug="Screw_Pitch_Gauge_No_Gap", scenes=[
 #   printed p.38 "Metric socket head cap screws – dimensions": M8 × 1.25 – head diameter A max 13.0, head height H max 8.0.
 #   Depth: a counterbore shallower than the head height leaves the head standing above the surface (geometry); the
 #   drawing's depth governs. Ø13 = head Ø max → no clearance. Drawings schematic.
+# Rev 2 (reviewer GENESIS-20261205-REVIEW-61-ceb32e87, changes required): A 13.0 and H 8.0 are MAXIMUM values, so
+#   "Ø13 = no clearance" and "depth < 8.0 → head proud" hold only for a max-size head. Now: Ø13 = no GUARANTEED clearance;
+#   head projects if the actual seated head height exceeds the actual counterbore depth; design depth for H max +
+#   machining tolerance and seating / under-head radius clearance; drawing governs. 5 / 8.5 mm kept as a max-size example.
 H61 = dict(hook="M8 counterbore Ø = ?", hsize=76, hook2="3 வினாடியில் பதில்? (Unbrako)", h2size=46, s=0, e=4.2, svg=f'''
 <text class="fig" x="24" y="44">M8 SOCKET HEAD CAP SCREW</text><text class="fig" x="754" y="44" text-anchor="end" style="fill:{OR}">HEAD Ø13 MAX</text>
 <circle class="until" data-end="3.0" cx="389" cy="250" r="140" fill="none" stroke="#2E5878" stroke-width="18"/>
@@ -171,33 +175,33 @@ def cbore(cx, y0, s, cb, depth, col, head_lab, t=0.2):
 
 R61 = dict(id="61", slug="Counterbore_M8_Socket_Head_Cap_Screw", scenes=[
  H61,
- dict(s=4.2, e=11.2, tag="ANSWER  /  02", title="Ø14.25 mm", tsize=84, sub="Head Ø13 + clearance", ssize=50,
+ dict(s=4.2, e=11.2, tag="ANSWER  /  02", title="Ø14.25 mm", tsize=84, sub="Head Ø13 max + clearance", ssize=50,
       svg=fig("M8 · UNBRAKO TABLE", "CATALOGUE p.83", orange=True) + f'''
 <g class="a" data-t="0.2">{box(40, 70, 698, 110, GRN, 3)}<text x="66" y="118" style="font:700 30px Inter" fill="#fff">COUNTERBORE Ø</text>
 <text x="66" y="160" class="mo" style="font-size:30px;fill:{GRN}">14.25 mm</text></g>{tick(690, 125, 0.6)}
 <g class="a" data-t="0.9">{box(40, 210, 698, 110, RED, 3)}<text x="66" y="258" style="font:700 30px Inter" fill="#fff">Ø13 = HEAD Ø MAX</text>
-<text x="66" y="300" style="font:600 24px Plex" fill="#BFD6E8">NO CLEARANCE FOR THE HEAD</text></g>{cross(690, 265, 1.1)}
+<text x="66" y="300" style="font:600 24px Plex" fill="#BFD6E8">NO GUARANTEED CLEARANCE FOR THE HEAD</text></g>{cross(690, 265, 1.1)}
 <g class="a" data-t="1.4">{box(40, 350, 698, 110, LINE, 2)}<text x="66" y="398" style="font:700 30px Inter" fill="#fff">8.4 = DRILL (CLOSE FIT)</text>
 <text x="66" y="440" style="font:600 24px Plex" fill="#BFD6E8">NORMAL FIT 8.80 · UNBRAKO</text></g>''',
       body="Head Ø அதிகபட்சம் 13 mm; Unbrako counterbore Ø 14.25 mm.", body_t=1.8),
- dict(s=11.2, e=17.0, tag="CHECK  /  03", title="Depth ≥ 8.0 mm", tsize=80, sub="Head height H max 8.0", ssize=50,
-      svg=fig("SECTION · M8 HEAD 13 × 8", "SCHEMATIC", orange=True)
+ dict(s=11.2, e=17.0, tag="CHECK  /  03", title="Depth ≥ actual H", tsize=76, sub="Design: H max 8.0 + tol.", ssize=50,
+      svg=fig("H max = 8.0 mm", "MAX-SIZE EXAMPLE", orange=True)
           + cbore(200, 120, 12, 14.25, 5, RED, "DEPTH 5 → HEAD PROUD", 0.2)
           + cbore(585, 120, 12, 14.25, 8.5, GRN, "DEPTH 8.5 → BELOW", 0.9)
           + cross(330, 80, 0.5) + tick(715, 80, 1.1)
-          + '<text class="m a" data-t="1.4" x="389" y="500" text-anchor="middle" style="font-size:18px">5 AND 8.5 mm ARE EXAMPLES · DRAWING DEPTH RULES</text>',
-      body="Depth head height-ஐ விடக் குறைவு என்றால் head மேலே நீட்டும்.", body_t=1.7),
- dict(s=17.0, e=22.8, tag="INTERVIEW  /  04", title="How to answer", tsize=78, sub="3 values", ssize=50,
+          + '<text class="m a" data-t="1.4" x="389" y="500" text-anchor="middle" style="font-size:18px">5 AND 8.5 mm: MAX-SIZE HEAD EXAMPLE · DRAWING RULES</text>',
+      body="Seated head height depth-ஐ விட அதிகம் என்றால் head மேலே நீட்டும்.", body_t=1.7),
+ dict(s=17.0, e=22.8, tag="INTERVIEW  /  04", title="How to answer", tsize=78, sub="4 values", ssize=50,
       svg=fig("M8 SOCKET HEAD CAP SCREW", "UNBRAKO", orange=True) + code(40, 70, [
           [("HEAD Ø (A max)     ", "#E6F0F7"), ("13.0", OR)],
-          [("HEAD HEIGHT (H)    ", "#E6F0F7"), ("8.0", OR)],
+          [("HEAD HEIGHT H max  ", "#E6F0F7"), ("8.0", OR)],
           [("COUNTERBORE Ø      ", "#E6F0F7"), ("14.25", GRN)],
           [("DRILL close/normal ", "#E6F0F7"), ("8.40/8.80", OR)]], t0=0.2, dt=0.4, size=30, lh=56, w=698)
           + '<text class="m a" data-t="1.8" x="389" y="390" text-anchor="middle" style="font-size:22px">OTHER MAKERS AND DRAWINGS MAY DIFFER</text>'
           + '<text class="m a" data-t="2.0" x="389" y="440" text-anchor="middle" style="font-size:20px">UNBRAKO CATALOGUE pp.38, 83</text>',
       body="Drawing-ல் counterbore Ø, depth கொடுத்திருந்தால் அதுவே final.", body_t=2.2),
- dict(s=22.8, e=28.2, tag="REMEMBER  /  05", title="14.25, 13 அல்ல", tsize=80, sub="Depth ≥ head height 8.0", ssize=50,
-      svg=fig("HOW TO ANSWER") + chip(40, 66, 214, "Ø14.25", 0.1, OR, OR) + chip(282, 66, 214, "DEPTH ≥ 8", 0.2, OR, OR)
+ dict(s=22.8, e=28.2, tag="REMEMBER  /  05", title="14.25, 13 அல்ல", tsize=80, sub="Ø13: no guaranteed clearance", ssize=50,
+      svg=fig("HOW TO ANSWER") + chip(40, 66, 214, "Ø14.25", 0.1, OR, OR) + chip(282, 66, 214, "DEPTH ≥ H", 0.2, OR, OR)
           + chip(524, 66, 214, "DRILL 8.4", 0.3, OR, OR) + '''
 <text class="w a" data-t="0.6" x="40" y="230" style="font-size:30px">"Head Ø 13; clearance-க்காக Unbrako</text>
 <text class="w a" data-t="0.6" x="40" y="276" style="font-size:30px"> counterbore Ø 14.25 mm."</text>

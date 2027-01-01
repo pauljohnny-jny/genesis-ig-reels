@@ -1,0 +1,7 @@
+Gauge block burr: how to check? Gauge block-ன் measuring face-ல் burr உள்ளதா என்று பார்ப்பது, நீக்குவது எப்படி.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.22, Rectangular Gauge Blocks, Before Use 3–4)-படி: measuring faces-ஐச் சுத்தம் செய்த பின், optical flat (Order No.158-118) கொண்டு burr உள்ளதா என்று பாருங்கள். Burr இருந்தால் Ceraston (Order No.601645) அல்லது Arkansas stone கொண்டு நீக்குங்கள். கூடுதல் விவரம்: During Use 1 – block-கள் ஒன்றோடொன்று மோதுவதாலோ கீழே விழுவதாலோ burr போன்ற damage வரலாம்; அது accuracy-ஐப் பாதிக்கும். After Use 1 – recondition செய்தும் சரியாகவில்லை என்றால் block-ஐ மாற்ற வேண்டும். Block stacking Reel 57-ல் உள்ளது. Assumptions: Mitutoyo rectangular gauge blocks; burr அளவையோ, optical flat-ல் burr எப்படித் தெரியும் என்பதையோ source விளக்கவில்லை, அதனால் இங்கு சொல்லப்படவில்லை; வேறு maker என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic. VMC operator-கள் gauge block பயன்படுத்தும் முன் faces-ஐ ஒருமுறை check செய்யுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #GaugeBlocks #PrecisionMeasurement

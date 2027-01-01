@@ -1,0 +1,7 @@
+Line width: 2 or 10 µm? 0.01 mm micrometer-ல் thimble graduation line-ன் அகலம் எவ்வளவு.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.3, Outside Micrometers, During Use 2)-படி: graduation line-ன் அகலம் சுமார் 2 µm; இது 1 µm வரை (nearest 1 µm) படிக்க உதவும். ஒரு thimble division = 0.01 mm = 10 µm – அது line-ன் அகலம் அல்ல. Mitutoyo Fig. 3: index line, thimble line-ஐ விட அரை line அகலம் விலகினால் சுமார் +1 µm, ஒரு முழு line அகலம் விலகினால் சுமார் +2 µm. உதாரணம்: 6.25 mm + சுமார் 0.002 mm → சுமார் 6.252 mm (estimate). கூடுதல் விவரம்: அதே பக்கம், During Use 1 – parallax error தவிர்க்க graduations-ஐ நேர் மேலிருந்து படியுங்கள் (Reel 64). Assumptions: Mitutoyo outside micrometer, 0.01 mm graduation; 1 µm reading ஒரு estimate மட்டும் – micrometer-ன் accuracy specification அல்ல; 6.25 உதாரண மதிப்பு; reel drawing schematic, lines பெரிதாகக் காட்டப்பட்டுள்ளன (exaggerated for visibility). VMC operator-கள் estimate செய்த µm மதிப்பை "சுமார்" என்றே பதிவு செய்யுங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #Micrometer #PrecisionMeasurement

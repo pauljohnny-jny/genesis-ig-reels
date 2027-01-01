@@ -1,0 +1,7 @@
+Mic lying flat to zero? Outside micrometer-ஆல் bore gauge-ன் zero point-ஐ அமைக்கும்போது micrometer எந்த நிலையில் இருக்க வேண்டும்.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.6, Bore Gages, Before Use 3)-படி: அளக்கத் தொடங்கும் முன் zero point அமைக்கவும். Outside micrometer மூலம் initial setting செய்யும்போது micrometer-ஐ vertical நிலையில் வையுங்கள்; micrometer spindle மற்றும் gauge anvil, Fig. 1-ல் காட்டியபடி. Fig. 1: micrometer frame நேராக நிற்கிறது – anvil மேலே, spindle கீழிருந்து; bore gauge கிடைமட்டமாக, அதன் contact point micrometer anvil-ஐயும், அதன் anvil micrometer spindle-ஐயும் தொடுகிறது. Micrometer-ஐப் படுக்க வைத்து (flat) setting செய்வது maker காட்டிய layout அல்ல. கூடுதல் விவரம்: Mitutoyo bore gage checker (Order No. 515-590) zero adjustment-க்கான tool (Before Use 4); small-hole bore gauge-க்கும் micrometer vertical-ஆகவே (p.7, Before Use 4), அல்லது ring gauge / master part-ல் initial setting (p.7, During Use 2). Assumptions: Mitutoyo bore gauge; 50.00 mm உதாரண setting size மட்டும்; vertical நிலைக்கான காரணத்தை source சொல்லவில்லை, அதனால் இங்கு காரணம் சொல்லப்படவில்லை; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic. VMC operator-கள் micrometer-ஐ vertical-ஆக வைத்து setting செய்த பிறகே bore reading எடுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #BoreGauge #PrecisionMeasurement

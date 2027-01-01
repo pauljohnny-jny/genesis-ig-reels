@@ -1,0 +1,7 @@
+Last 2 mm: why drop feed? Parting off-ல் centre அருகில் வந்ததும் feed-ஐ ஏன் குறைக்க வேண்டும்.
+
+Sandvik Coromant (Parting off, Turning Handbook C-1020:18)-படி: centre-க்கு சுமார் 2 mm முன்பிருந்து feed-ஐ 75% வரை குறைக்கலாம்; இதனால் cutting force குறையும், tool life கூடும். உதாரணம்: 0.12 − 75% = 0.03 mm/rev. காரணம்: vc = π × D × n / 1000; D zero-வை நெருங்கும்போது vc-யும் zero-வை நெருங்கும். கூடுதல் விவரம்: centre height ±0.1 mm-க்குள் இருக்க வேண்டும்; centre-க்கு 0.5 mm முன் feed-ஐ நிறுத்தினால் part தானாக விழலாம் (எடை, நீளத்தைப் பொறுத்தது); sub spindle இருந்தால் சுமார் 1 mm முன் நிறுத்தி part-ஐ இழுத்து எடுக்கலாம். Assumptions: metric; D = வெட்டும் இடத்தின் diameter (mm), n = rev/min; X diameter-ல் program செய்யப்படுகிறது, அதனால் 2 mm முன் = X4.0; solid bar; 0.12 mm/rev உதாரண மதிப்பு. குறைக்கும் அளவு tool maker-ஐப் பொறுத்து மாறும் (Mitsubishi 50%, Walter 50–75%); உங்கள் insert-ன் பரிந்துரையையே பின்பற்றுங்கள். Turning-ல் workpiece சுழலும், tool feed ஆகும். CNC turning operator, VMC operator இருவருக்கும் interview-ல் உதவும் கேள்வி இது.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #CNCTurning #PartingOff

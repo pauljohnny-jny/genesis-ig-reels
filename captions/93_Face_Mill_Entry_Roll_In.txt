@@ -1,0 +1,7 @@
+Full feed into the edge? Face mill, workpiece-க்குள் நுழையும்போது (entry) என்ன கவனிக்க வேண்டும்.
+
+Sandvik Coromant Application guide (Heat resistant super alloys, C-2920:034, p.67, Milling with indexable inserts)-படி: cutter முழுவதும் engage ஆகும் வரை exit-ல் chip தடிமனாக இருக்கும். அதனால் cutter full cut-க்கு வரும் வரை entry-ஐக் கவனமாக program செய்யுங்கள் – இரண்டு வழிகளில் ஒன்று: (1) roll on entry – arc path-ல் நுழைவது; (2) reduced feed on entry – முழுவதும் engage ஆகும் வரை feed-ஐக் குறைப்பது. கூடுதல் விவரம்: p.66–67 – cutter-ஐ off-centre வைத்து exit chip-ஐ மெல்லியதாக வையுங்கள் (Reel 58); பெரிய surface-ல் cutter தொடர்ந்து contact-ல் இருக்கும் tool path-ஐத் தேர்வு செய்யுங்கள்; திசை மாறும்போது arc path சேர்த்தால் dwell, chatter வாய்ப்பு குறையும். Assumptions: indexable face mill, down milling, M03 (மேலிருந்து பார்க்க clockwise); இந்த guide heat resistant super alloys-க்கானது; இந்தப் பக்கம் feed-ஐ எவ்வளவு % குறைக்க வேண்டும் என்று சொல்லவில்லை, அதனால் இங்கு எண் எதுவும் சொல்லப்படவில்லை; உங்கள் material, cutter-க்கு tool maker-ன் data-வைப் பாருங்கள்; reel drawing schematic. VMC operator-கள் first cut-ல் entry path-ஐயும் entry feed-ஐயும் program-ல் சரிபாருங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #FaceMilling #CNCMachining

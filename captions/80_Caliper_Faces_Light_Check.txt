@@ -1,0 +1,7 @@
+Light between the jaws: OK? Caliper-ன் outside measuring faces நல்ல நிலையில் உள்ளதா என்று பார்ப்பது எப்படி.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.8, ABSOLUTE Coolant Proof Calipers, Before Use 5)-படி: measuring faces-ஐச் சுத்தம் செய்து மூடி, light-க்கு எதிரே பிடியுங்கள். Outside measuring faces இடையே வெளிச்சம் தெரியவில்லை என்றால் நல்ல நிலை. Faces-ல் contamination அல்லது burrs இருந்தால் அவை சேர்ந்து மூடாது, வெளிச்சம் தெரியும் – "வெளிச்சம் தெரிந்தால் சரி" என்பது தவறு. Inside measuring faces இடையே சிறிது வெளிச்சம் தெரிந்தால் அது நல்ல நிலை. கூடுதல் விவரம்: Before Use 2 – slider-ஐ main beam முழுவதும் நகர்த்தி, jamming இல்லாமல் சீராக நகர்கிறதா என்று பாருங்கள்; Before Use 4 – battery மாற்றிய பிறகு faces-ஐச் சுத்தம் செய்து தொடச் செய்து, ORIGIN button அழுத்தி zero point அமையுங்கள். Assumptions: Mitutoyo ABSOLUTE Coolant Proof caliper (Digimatic, dial caliper பக்கங்களிலும் இதே check உள்ளது); source எந்த gap மதிப்பையும் கொடுக்கவில்லை; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic, gap பெரிதாகக் காட்டப்பட்டுள்ளது (exaggerated for visibility). VMC operator-கள் shift தொடக்கத்தில் caliper jaws-ஐ இப்படிச் சரிபாருங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #Caliper #PrecisionMeasurement

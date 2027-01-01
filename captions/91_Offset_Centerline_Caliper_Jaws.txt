@@ -1,0 +1,7 @@
+Why are these jaws offset? Offset centerline caliper-ல் fixed jaw, moving jaw ஏன் வெவ்வேறு உயரத்தில் உள்ளன.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, p.13, ABSOLUTE Coolant Proof Offset Centerline Calipers)-படி: hole-கள் வெவ்வேறு உயரத்தில் இருப்பதற்கு ஏற்ப fixed jaw, moving jaw இரண்டும் offset செய்யப்பட்டுள்ளன (உதாரணம்: stepped part-ல் ஒரு hole கீழ் step-லும் மற்றொன்று மேல் step-லும்). During Use 1 – எல்லா அளவுகளிலும் ஒரே அளவு force கொடுத்து, measuring faces-ஐ நிலையாக வையுங்கள். During Use 2 – measuring faces சாய்ந்த நிலையில் அளக்காதீர்கள். கூடுதல் விவரம்: Before Use 5 – jaws-ஐ மூடி light-க்கு எதிரே பார்த்து contact surfaces-ஐச் சரிபாருங்கள் (light check Reel 80-ல் உள்ளது). Assumptions: Mitutoyo offset centerline caliper; display reading எதைக் குறிக்கிறது என்பதை இந்த source பக்கம் விளக்கவில்லை, அதனால் இங்கு சொல்லப்படவில்லை – model manual-ஐப் பாருங்கள்; வேறு maker என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic. VMC operator-கள் வெவ்வேறு உயர hole-களை அளக்கும்போது ஒரே force, நேரான faces-ஐக் கவனியுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #Caliper #PrecisionMeasurement

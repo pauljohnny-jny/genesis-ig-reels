@@ -1,0 +1,7 @@
+Height gauge done: scriber where? Height gauge-ஐப் பயன்படுத்தி முடித்ததும் scriber-ஐ எங்கே, எப்படி வைப்பது.
+
+Mitutoyo Check Points for Measuring Instruments (E12024, pp.14–17, Height Gages, After Use 2)-படி: height gauge சிறிது நேரம் பயன்படுத்தப்படாவிட்டால், scriber-ஐ clamp செய்யாமல் (unclamped), surface plate-க்குச் சற்று மேலே, ஆனால் plate-ஐத் தொடாமல் வையுங்கள். பதில் C. Source தரும் காரணம்: scriber tip-ல் தவறுதலாகப் பட்டு காயம் ஏற்படும் அபாயத்தைத் தவிர்க்க. After Use 3: scriber எந்த நேரத்திலும் surface plate-ன் ஓரத்தைத் தாண்டி வெளியே நீட்டிக்கொண்டிருக்கக்கூடாது. கூடுதல் விவரம்: Before Use – height gauge-ஐத் தூக்கிச் செல்லும்போது இரண்டு கைகளாலும், ஒரு கை slider-லும் ஒரு கை base-லும் பிடியுங்கள்; scriber-ஐ column-க்கு முடிந்தவரை அருகில் அமையுங்கள் (Before Use 1). Assumptions: Mitutoyo height gauge (Digimatic, ABSOLUTE Digimatic, vernier, dial – நான்கு பக்கங்களிலும் இதே After Use குறிப்பு); "சற்று மேலே" என்பதற்கு source எந்த mm மதிப்பையும் கொடுக்கவில்லை, அதனால் இங்கு எண் எதுவும் சொல்லப்படவில்லை; வேறு maker அல்லது model என்றால் அதன் manual-ஐப் பின்பற்றுங்கள்; reel drawing schematic. VMC operator-கள் inspection முடிந்ததும் scriber-ஐ இப்படியே park செய்யுங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #HeightGauge #PrecisionMeasurement

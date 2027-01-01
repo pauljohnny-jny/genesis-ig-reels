@@ -1,0 +1,7 @@
+ae 2 mm: fz 0.10 or 0.17? Side milling-ல் ae சிறியதாக இருக்கும்போது feed per tooth (fz) எப்படி மாறும்.
+
+பதில் B: 0.17 mm/tooth. Sandvik Coromant (Entering angle and chip thickness in milling)-படி: ae, cutter diameter-ன் 50%-க்குக் குறைந்தால் maximum chip thickness (hex), fz-ஐ விட மெலியும் (radial chip thinning). உதாரணம்: Dc = 20 mm, ae = 2 mm → ae / Dc = 10%, factor 1.66; hex 0.1 mm வேண்டுமென்றால் fz = 0.1 × 1.66 = 0.17 mm/tooth. fz 0.10 மட்டும் கொடுத்தால் hex = 0.10 / 1.66 = 0.06 mm தான். கூடுதல் விவரம், அதே table: 50–100% × 1.0; 25% × 1.16; 20% × 1.25; 10% × 1.66; 5% × 2.3. fz மாறினால் vf = n × fz × பற்களின் எண்ணிக்கை என்று table feed-ஐ மீண்டும் கணக்கிடுங்கள். Assumptions: metric; 90° cutter, straight edge, side milling; hex 0.1 mm உதாரண மதிப்பு; மதிப்புகள் round செய்யப்பட்டவை. Inside corner-ல் ae கூடும், அங்கே feed-ஐக் கூட்ட வேண்டாம்; tool maker-ன் hex வரம்பு, machine, clamping எல்லாவற்றையும் பாருங்கள். Entering angle தரும் chip thinning வேறு கணக்கு. Milling-ல் cutter சுழலும், cutter-க்கும் workpiece-க்கும் இடையே relative feed. VMC operator-கள் finishing pass-ல் ae / Dc-ஐ முதலில் பாருங்கள்.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCMilling #ChipThinning
