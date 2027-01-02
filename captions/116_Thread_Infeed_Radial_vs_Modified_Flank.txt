@@ -1,0 +1,7 @@
+P 3 thread chatter: A or B? Thread turning-ல் radial infeed, modified flank infeed இரண்டில் எதை முயற்சி செய்வது.
+
+பதில் B: modified flank infeed. Sandvik Coromant (How to choose infeed method in thread turning)-படி இதுவே முதல் தேர்வு: chip ஒரு பக்கம் மட்டும் உருவாகும், insert-க்கு வெப்பம் குறைவு, பெரிய thread-களுக்கும் vibration பிரச்சினைக்கும் பயன்படும். Radial infeed-ல் (நேராக உள்ளே) இரண்டு flank-ம் ஒன்றாக வெட்டும்; chip கடினமான V வடிவம், insert முனை அதிகம் சூடாகும், பெரிய pitch-ல் vibration ஆபத்து; ஆனால் fine pitch-க்கு அது பொருந்தும். உதாரணம், 60° thread: flank angle 60 / 2 = 30°, infeed angle 30 − 1 = 29°; ஆழம் 0.20 mm கூடினால் Z நகர்வு = 0.20 × tan 29° = 0.11 mm; radial-ல் Z நகர்வு 0. கூடுதல் விவரம்: அந்த 1°, மறு பக்க edge உரசாமல் இருக்க; chip-breaking geometry insert-க்கு Sandvik சொல்லும் மதிப்பு இது, அந்த insert-களுக்கு radial infeed பொருந்தாது. Pitch 5 mm-க்கு மேல் incremental infeed-ஐயும் பாருங்கள். Assumptions: metric (mm), ஆழம் = radial depth; P 3, 0.20 mm உதாரண மதிப்புகள்; Z நகர்வு எங்கள் கணக்கு; reel drawing schematic; உங்கள் insert maker சொல்லும் infeed angle-ஐயே பின்பற்றுங்கள். Chatter-க்கு overhang, clamping, centre height-ம் காரணமாக இருக்கலாம்; அவற்றையும் சரிபாருங்கள். Turning-ல் workpiece சுழலும், tool feed ஆகும். CNC turning operator, VMC operator இருவருக்கும் interview-ல் உதவும் கேள்வி இது.
+
+இதை உங்கள் VMC நண்பருக்கு அனுப்புங்கள்.
+
+#VMCOperator #CNCTurning #ThreadTurning

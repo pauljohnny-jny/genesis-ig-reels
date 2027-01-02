@@ -1,0 +1,7 @@
+G99: drill hits the clamp. Drilling cycle-ல் hole-களுக்கு நடுவே clamp இருந்தால் G98 எங்கே கொடுக்க வேண்டும்.
+
+Haas mill example (Haas Mill Operator's Manual, Mill Programming Workbook): hole முடிந்ததும் G98, cycle-க்கு முன் இருந்த Z உயரத்துக்கு (initial Z) திரும்பும்; G99, R plane-க்கு மட்டும் திரும்பும். அதனால் hole 2, hole 3 நடுவே clamp இருந்தால், G98-ஐ hole 2 வரியில் கொடுங்கள்; drill முதலில் மேலே போய், பிறகு clamp-ஐத் தாண்டும். Hole 3 வரியில் கொடுத்தால் தாமதம்; அதற்குள் drill, R உயரத்திலேயே நகர்ந்துவிடும். உதாரணம்: G43 H01 Z25. / G99 G81 X20. Z-10. R2. F120. / G98 X40. / G99 X90. / G80. கூடுதல் விவரம்: G98, G99 இரண்டும் மாற்றும் வரை active ஆக இருக்கும்; Haas default G98. பாதையில் தடை இல்லாவிட்டால் G99 நேரத்தை மிச்சப்படுத்தும். Assumptions: metric (mm), G90 active, Z0 = part-ன் மேல் face, clamp மேல் உயரம் Z15, initial Z25, R2 எல்லாம் உதாரண மதிப்புகள்; initial Z, clamp, bolt, nut எல்லாவற்றையும் விட உயரமாக இருக்க வேண்டும்; reel drawing schematic, not to scale; reel-ல் உள்ளது முழு program அல்ல; மற்ற control-களில் மாறலாம், உங்கள் machine manual-ஐப் பாருங்கள். VMC operator-கள் prove-out-ல் hole-களுக்கு இடையேயான நகர்வை single block-ல் பாருங்கள்.
+
+நேர்முகத் தேர்வுக்கு முன் பார்க்க இந்தப் பதிவை save செய்யுங்கள்.
+
+#VMCOperator #CNCProgramming #CNCMilling
